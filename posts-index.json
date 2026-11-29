@@ -1,0 +1,3934 @@
+{
+  "method": {
+    "date": "2026-11-29",
+    "candidate_unique": 445,
+    "opened_unique": 249,
+    "text_sample": 200,
+    "long_text_sample": 158,
+    "short_text_sample": 42,
+    "brand_counts": {
+      "小米18 Fold": 77,
+      "两机均涉及": 26,
+      "华为Pura X Max": 97
+    },
+    "unique_authors": 198,
+    "topic_mentions": {
+      "应用/系统适配": 76,
+      "握持/机身": 45,
+      "影像/视频通话": 52,
+      "续航/充电": 56,
+      "折痕/屏幕观感": 46,
+      "温度/发热": 20,
+      "维修/保障/耐用": 22,
+      "价格/保值": 31
+    },
+    "topic_mentions_scope": "long_text_sample_only",
+    "annotated_main": 200
+  },
+  "posts": [
+    {
+      "number": 1,
+      "id": "6ae226cf000000003402356f",
+      "title": "跟风买了目前最贵的一台手机",
+      "author": "灵感菇",
+      "published_date_china": "2026-10-29",
+      "brand": "小米18 Fold",
+      "category": "简短自述",
+      "research_note": "对小米质感与需求匹配满意，缺少细分体验。",
+      "reading_tier": "短评或问答",
+      "topics": [
+        "价格/保值"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6ae226cf000000003402356f",
+      "queries": [
+        "小米18 Fold",
+        "小米18fold 华为pura x max 对比",
+        "小米18fold 拍照 折痕"
+      ]
+    },
+    {
+      "number": 2,
+      "id": "6aed8e6a000000002b02974d",
+      "title": "四家热门阔折叠，到底怎么选？",
+      "author": "欧润橘（数码）",
+      "published_date_china": "2026-11-06",
+      "brand": "两机均涉及",
+      "category": "参数导购",
+      "research_note": "按场景比较四款机型；不属于同条件实测。",
+      "reading_tier": "较长正文",
+      "topics": [
+        "应用/系统适配",
+        "握持/机身",
+        "影像/视频通话",
+        "续航/充电",
+        "温度/发热",
+        "价格/保值"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6aed8e6a000000002b02974d",
+      "queries": [
+        "小米18 Fold",
+        "华为 Pura X Max",
+        "小米18fold 拍照 折痕"
+      ]
+    },
+    {
+      "number": 3,
+      "id": "6aa22263000000000d025cc0",
+      "title": "华为Pura x max和小米18fold选哪个",
+      "author": "佑是折个辉",
+      "published_date_china": "2026-09-10",
+      "brand": "两机均涉及",
+      "category": "选购讨论",
+      "research_note": "纠结小米硬件与华为生态；部分担忧来自转述。",
+      "reading_tier": "较长正文",
+      "topics": [
+        "应用/系统适配"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6aa22263000000000d025cc0",
+      "queries": [
+        "小米18 Fold",
+        "华为 Pura X Max",
+        "Pura X Max 续航 适配",
+        "小米18fold 华为pura x max 对比"
+      ]
+    },
+    {
+      "number": 4,
+      "id": "6ad8bf6b0000000033036264",
+      "title": "🍎果粉实地来看华为折叠，说点大实话….",
+      "author": "Roooose_",
+      "published_date_china": "2026-10-21",
+      "brand": "华为Pura X Max",
+      "category": "门店体验",
+      "research_note": "喜欢华为配色与手感，仍顾虑离开苹果生态。",
+      "reading_tier": "较长正文",
+      "topics": [],
+      "url": "https://www.xiaohongshu.com/explore/6ad8bf6b0000000033036264",
+      "queries": [
+        "华为 Pura X Max",
+        "Pura X Max 缺点",
+        "Pura X Max 续航 适配",
+        "小米18fold 华为pura x max 对比",
+        "Pura X Max 拍照 折痕",
+        "Pura X Max 使用体验"
+      ]
+    },
+    {
+      "number": 5,
+      "id": "6ab0b84d000000000b00c893",
+      "title": "小米18FOLD使用体验 槽点篇",
+      "author": "Rythem",
+      "published_date_china": "2026-09-21",
+      "brand": "小米18 Fold",
+      "category": "自述体验",
+      "research_note": "小米主题适配、配件选择和特定索尼耳机通话兼容受批评；折痕随使用加深。",
+      "reading_tier": "较长正文",
+      "topics": [
+        "应用/系统适配",
+        "折痕/屏幕观感",
+        "价格/保值"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6ab0b84d000000000b00c893",
+      "queries": [
+        "小米18 Fold",
+        "小米18fold 缺点",
+        "小米18fold 续航 适配"
+      ]
+    },
+    {
+      "number": 6,
+      "id": "69eb291d0000000020007004",
+      "title": "🙃我真的只是去打球路过而已...",
+      "author": "卷仔JonCheng",
+      "published_date_china": "2026-04-24",
+      "brand": "华为Pura X Max",
+      "category": "购机分享",
+      "research_note": "门店试用后预定华为，缺少后续长期体验。",
+      "reading_tier": "较长正文",
+      "topics": [],
+      "url": "https://www.xiaohongshu.com/explore/69eb291d0000000020007004",
+      "queries": [
+        "华为 Pura X Max",
+        "Pura X Max 拍照 折痕"
+      ]
+    },
+    {
+      "number": 7,
+      "id": "6aef2bf5000000000e02778e",
+      "title": "简单聊聊小米18Fold使用体验",
+      "author": "32",
+      "published_date_china": "2026-11-07",
+      "brand": "小米18 Fold",
+      "category": "自述体验",
+      "research_note": "小米用于读书和游戏较满意；拍照评价一般，续航评价有较低需求前提。",
+      "reading_tier": "较长正文",
+      "topics": [
+        "应用/系统适配",
+        "握持/机身",
+        "影像/视频通话",
+        "续航/充电",
+        "折痕/屏幕观感"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6aef2bf5000000000e02778e",
+      "queries": [
+        "小米18 Fold",
+        "小米18fold 缺点",
+        "小米18fold 续航 适配",
+        "小米18fold 拍照 折痕"
+      ]
+    },
+    {
+      "number": 8,
+      "id": "6a9fe75100000000260209c3",
+      "title": "华为小米折叠屏参数对比",
+      "author": "华为数码",
+      "published_date_china": "2026-09-08",
+      "brand": "两机均涉及",
+      "category": "爆料转述",
+      "research_note": "正文明确包含未发布时的爆料参数，排除出已证实规格依据。",
+      "reading_tier": "较长正文",
+      "topics": [
+        "影像/视频通话",
+        "续航/充电",
+        "价格/保值"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6a9fe75100000000260209c3",
+      "queries": [
+        "小米18 Fold",
+        "华为 Pura X Max",
+        "小米18fold 华为pura x max 对比"
+      ]
+    },
+    {
+      "number": 9,
+      "id": "6adc1941000000003300ee81",
+      "title": "你喜欢iPhoneDuo还是华为的适配？",
+      "author": "一薪一亿",
+      "published_date_china": "2026-10-24",
+      "brand": "华为Pura X Max",
+      "category": "界面对比",
+      "research_note": "比较苹果与华为导航栏布局，没有提供两机实测性能。",
+      "reading_tier": "较长正文",
+      "topics": [
+        "应用/系统适配"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6adc1941000000003300ee81",
+      "queries": [
+        "华为 Pura X Max",
+        "Pura X Max 续航 适配",
+        "小米18fold 华为pura x max 对比",
+        "Pura X Max 使用体验"
+      ]
+    },
+    {
+      "number": 10,
+      "id": "6a58878a0000000011007882",
+      "title": "苹果17pm换华为purax max",
+      "author": "🌽🌽🌽🌽🌽🌽🌽🌽",
+      "published_date_china": "2026-07-16",
+      "brand": "华为Pura X Max",
+      "category": "简短购机分享",
+      "research_note": "转华为数日仍有新鲜感，未形成具体长期评价。",
+      "reading_tier": "短评或问答",
+      "topics": [],
+      "url": "https://www.xiaohongshu.com/explore/6a58878a0000000011007882",
+      "queries": [
+        "华为 Pura X Max",
+        "Pura X Max 缺点",
+        "Pura X Max 续航 适配",
+        "Pura X Max 拍照 折痕"
+      ]
+    },
+    {
+      "number": 11,
+      "id": "6aa36b76000000002a005835",
+      "title": "小米18Fold",
+      "author": "B1g jiao",
+      "published_date_china": "2026-09-11",
+      "brand": "小米18 Fold",
+      "category": "自述体验",
+      "research_note": "小米首日流畅及配色获好评，抖音显示与扬声器听感被吐槽。",
+      "reading_tier": "较长正文",
+      "topics": [
+        "应用/系统适配",
+        "握持/机身",
+        "影像/视频通话",
+        "折痕/屏幕观感"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6aa36b76000000002a005835",
+      "queries": [
+        "小米18 Fold",
+        "小米18fold 缺点",
+        "小米18fold 续航 适配",
+        "小米18fold 华为pura x max 对比",
+        "小米18fold 拍照 折痕"
+      ]
+    },
+    {
+      "number": 12,
+      "id": "6b04ff160000000026026397",
+      "title": "小米18fold",
+      "author": "大河拓海",
+      "published_date_china": "2026-11-24",
+      "brand": "小米18 Fold",
+      "category": "简短自述",
+      "research_note": "小米用月余作为备用机满意，主观认为拍照质感不及苹果Duo。",
+      "reading_tier": "短评或问答",
+      "topics": [
+        "影像/视频通话"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6b04ff160000000026026397",
+      "queries": [
+        "小米18 Fold",
+        "小米18fold 缺点",
+        "小米18fold 续航 适配",
+        "小米18fold 华为pura x max 对比",
+        "小米18fold 拍照 折痕"
+      ]
+    },
+    {
+      "number": 13,
+      "id": "69e8329e000000002202a995",
+      "title": "Pura X 对比 Pura X MAX 体验",
+      "author": "快乐的圆⭕",
+      "published_date_china": "2026-04-22",
+      "brand": "华为Pura X Max",
+      "category": "跨代对比",
+      "research_note": "作者认为Max折痕较Pura X改善，强调逆光更明显；不能作与小米的直接结论。",
+      "reading_tier": "较长正文",
+      "topics": [
+        "折痕/屏幕观感"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/69e8329e000000002202a995",
+      "queries": [
+        "华为 Pura X Max",
+        "Pura X Max 缺点",
+        "Pura X Max 拍照 折痕",
+        "Pura X Max 使用体验"
+      ]
+    },
+    {
+      "number": 14,
+      "id": "6aafc08b0000000028031d88",
+      "title": "小米18fold有一个全网都没人讲的大问题",
+      "author": "老梵",
+      "published_date_china": "2026-09-20",
+      "brand": "小米18 Fold",
+      "category": "娱乐观点",
+      "research_note": "用摸鱼场景调侃小米内外屏取舍，不作技术缺陷证据。",
+      "reading_tier": "短评或问答",
+      "topics": [],
+      "url": "https://www.xiaohongshu.com/explore/6aafc08b0000000028031d88",
+      "queries": [
+        "小米18 Fold",
+        "小米18fold 缺点",
+        "小米18fold 续航 适配",
+        "小米18fold 拍照 折痕"
+      ]
+    },
+    {
+      "number": 15,
+      "id": "6a3ddf6d00000000220152e5",
+      "title": "快！Pura X Max极限四选一",
+      "author": "久久",
+      "published_date_china": "2026-06-26",
+      "brand": "华为Pura X Max",
+      "category": "配色问答",
+      "research_note": "在华为配色之间求建议，没有性能或使用证据。",
+      "reading_tier": "短评或问答",
+      "topics": [],
+      "url": "https://www.xiaohongshu.com/explore/6a3ddf6d00000000220152e5",
+      "queries": [
+        "华为 Pura X Max",
+        "Pura X Max 拍照 折痕"
+      ]
+    },
+    {
+      "number": 16,
+      "id": "69e608c2000000001d01dc4f",
+      "title": "不敢恭维。。。",
+      "author": "咸柠七Lemon",
+      "published_date_china": "2026-04-20",
+      "brand": "华为Pura X Max",
+      "category": "门店体验",
+      "research_note": "华为宽机身影响拍摄操作，马达评价负面；续航主要是推测。",
+      "reading_tier": "较长正文",
+      "topics": [
+        "应用/系统适配",
+        "握持/机身",
+        "影像/视频通话",
+        "续航/充电",
+        "折痕/屏幕观感",
+        "价格/保值"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/69e608c2000000001d01dc4f",
+      "queries": [
+        "华为 Pura X Max",
+        "Pura X Max 缺点",
+        "Pura X Max 续航 适配",
+        "Pura X Max 拍照 折痕",
+        "Pura X Max 使用体验"
+      ]
+    },
+    {
+      "number": 17,
+      "id": "6afe68e5000000001b01fdce",
+      "title": "小米18fold  折叠屏做不好就建议别做了",
+      "author": "FiFi",
+      "published_date_china": "2026-11-19",
+      "brand": "小米18 Fold",
+      "category": "故障自述",
+      "research_note": "小米用户报告内屏开裂并更换屏幕，对原因说明和服务过程不满；无独立鉴定。",
+      "reading_tier": "较长正文",
+      "topics": [
+        "维修/保障/耐用"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6afe68e5000000001b01fdce",
+      "queries": [
+        "小米18 Fold",
+        "小米18fold 缺点",
+        "小米18fold 续航 适配"
+      ]
+    },
+    {
+      "number": 18,
+      "id": "6aa6d4af0000000028001940",
+      "title": "小米高端机使用三天真实感受",
+      "author": "yy与某男",
+      "published_date_china": "2026-09-14",
+      "brand": "小米18 Fold",
+      "category": "自述体验",
+      "research_note": "小米下载及充电发热，小手需双手打字，MOJi辞书等应用有遮挡反馈。",
+      "reading_tier": "较长正文",
+      "topics": [
+        "应用/系统适配",
+        "握持/机身",
+        "续航/充电",
+        "折痕/屏幕观感",
+        "温度/发热"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6aa6d4af0000000028001940",
+      "queries": [
+        "小米18 Fold",
+        "小米18fold 缺点",
+        "小米18fold 续航 适配",
+        "小米18fold 拍照 折痕"
+      ]
+    },
+    {
+      "number": 19,
+      "id": "6a56fa8f000000002100b008",
+      "title": "（无标题）",
+      "author": "KUROKURO",
+      "published_date_china": "2026-07-15",
+      "brand": "华为Pura X Max",
+      "category": "简短观点",
+      "research_note": "称对华为失去新鲜感，未说明原因，不用于优劣结论。",
+      "reading_tier": "短评或问答",
+      "topics": [],
+      "url": "https://www.xiaohongshu.com/explore/6a56fa8f000000002100b008",
+      "queries": [
+        "华为 Pura X Max",
+        "Pura X Max 缺点",
+        "Pura X Max 续航 适配",
+        "Pura X Max 拍照 折痕"
+      ]
+    },
+    {
+      "number": 20,
+      "id": "6a8f90c90000000029037645",
+      "title": "华为pura x max值得买吗",
+      "author": "momo",
+      "published_date_china": "2026-08-27",
+      "brand": "华为Pura X Max",
+      "category": "选购问答",
+      "research_note": "担心鸿蒙功能不完善，属于购前顾虑。",
+      "reading_tier": "短评或问答",
+      "topics": [],
+      "url": "https://www.xiaohongshu.com/explore/6a8f90c90000000029037645",
+      "queries": [
+        "华为 Pura X Max",
+        "Pura X Max 缺点",
+        "Pura X Max 续航 适配"
+      ]
+    },
+    {
+      "number": 21,
+      "id": "6ac1e27c000000000a01f6f9",
+      "title": "小米18fold",
+      "author": "藉用白茅",
+      "published_date_china": "2026-10-04",
+      "brand": "小米18 Fold",
+      "category": "自述体验",
+      "research_note": "喜欢小米外观及后摄自拍，抱怨保护壳选择少。",
+      "reading_tier": "较长正文",
+      "topics": [
+        "握持/机身",
+        "影像/视频通话"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6ac1e27c000000000a01f6f9",
+      "queries": [
+        "小米18 Fold",
+        "小米18fold 续航 适配",
+        "小米18fold 拍照 折痕"
+      ]
+    },
+    {
+      "number": 22,
+      "id": "6aaf177700000000250362d6",
+      "title": "小米18fold跌的够快的",
+      "author": "徜徉不徜徉",
+      "published_date_china": "2026-09-20",
+      "brand": "小米18 Fold",
+      "category": "价格观点",
+      "research_note": "根据闲鱼挂牌称小米降价，未核实成交与成色条件。",
+      "reading_tier": "短评或问答",
+      "topics": [],
+      "url": "https://www.xiaohongshu.com/explore/6aaf177700000000250362d6",
+      "queries": [
+        "小米18 Fold",
+        "小米18fold 续航 适配"
+      ]
+    },
+    {
+      "number": 23,
+      "id": "6aa0f9ad000000002b0269ae",
+      "title": "华为小米三星，都在做更宽的折叠屏",
+      "author": "SCOTT",
+      "published_date_china": "2026-09-09",
+      "brand": "两机均涉及",
+      "category": "行业讨论",
+      "research_note": "比较短宽折叠形态，包含当时的苹果传闻，不作现售规格依据。",
+      "reading_tier": "较长正文",
+      "topics": [],
+      "url": "https://www.xiaohongshu.com/explore/6aa0f9ad000000002b0269ae",
+      "queries": [
+        "小米18 Fold",
+        "小米18fold 华为pura x max 对比"
+      ]
+    },
+    {
+      "number": 24,
+      "id": "6a8d797f000000000a0092e1",
+      "title": "（无标题）",
+      "author": "魏",
+      "published_date_china": "2026-08-25",
+      "brand": "华为Pura X Max",
+      "category": "征集反馈",
+      "research_note": "征集华为缺点，正文没有具体用机证据。",
+      "reading_tier": "短评或问答",
+      "topics": [],
+      "url": "https://www.xiaohongshu.com/explore/6a8d797f000000000a0092e1",
+      "queries": [
+        "华为 Pura X Max",
+        "Pura X Max 缺点",
+        "Pura X Max 续航 适配",
+        "Pura X Max 使用体验"
+      ]
+    },
+    {
+      "number": 25,
+      "id": "6ad32ecd000000000b005ca1",
+      "title": "小米18fold优缺点",
+      "author": "奶茶治疗失眠",
+      "published_date_china": "2026-10-17",
+      "brand": "小米18 Fold",
+      "category": "自述体验",
+      "research_note": "小米短宽外形讨喜，但作者觉得外屏内容少、低清视频放大后观感差。",
+      "reading_tier": "较长正文",
+      "topics": [
+        "续航/充电"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6ad32ecd000000000b005ca1",
+      "queries": [
+        "小米18 Fold",
+        "小米18fold 缺点",
+        "小米18fold 续航 适配",
+        "小米18fold 华为pura x max 对比"
+      ]
+    },
+    {
+      "number": 26,
+      "id": "6a93df640000000007006a4a",
+      "title": "华为Pura X Max｜女生谨慎入手😭真实测评",
+      "author": "拿铁不加糖",
+      "published_date_china": "2026-08-30",
+      "brand": "华为Pura X Max",
+      "category": "自述体验",
+      "research_note": "华为大屏阅读好评；小手握持、隐私和配件成本是作者主要顾虑。",
+      "reading_tier": "较长正文",
+      "topics": [
+        "应用/系统适配",
+        "握持/机身",
+        "折痕/屏幕观感",
+        "维修/保障/耐用"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6a93df640000000007006a4a",
+      "queries": [
+        "华为 Pura X Max",
+        "Pura X Max 缺点",
+        "Pura X Max 拍照 折痕"
+      ]
+    },
+    {
+      "number": 27,
+      "id": "69f003b1000000001f004ce9",
+      "title": "Pura X Max已到手，感觉好失望，好想退，纠结",
+      "author": "泥潭.",
+      "published_date_china": "2026-04-28",
+      "brand": "华为Pura X Max",
+      "category": "自述体验",
+      "research_note": "华为隐私空间里的出境易工作流受阻，同时纠结全包保护壳。",
+      "reading_tier": "较长正文",
+      "topics": [
+        "应用/系统适配"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/69f003b1000000001f004ce9",
+      "queries": [
+        "Pura X Max 缺点",
+        "Pura X Max 续航 适配",
+        "Pura X Max 拍照 折痕",
+        "Pura X Max 使用体验"
+      ]
+    },
+    {
+      "number": 28,
+      "id": "6aa50d260000000028039772",
+      "title": "小米18fold缺点居然这么明显！",
+      "author": "Forever Dog",
+      "published_date_china": "2026-09-12",
+      "brand": "小米18 Fold",
+      "category": "娱乐观点",
+      "research_note": "以铰链双关玩梗，排除出耐用及转轴性能证据。",
+      "reading_tier": "短评或问答",
+      "topics": [],
+      "url": "https://www.xiaohongshu.com/explore/6aa50d260000000028039772",
+      "queries": [
+        "小米18 Fold",
+        "小米18fold 缺点",
+        "小米18fold 续航 适配",
+        "小米18fold 拍照 折痕"
+      ]
+    },
+    {
+      "number": 29,
+      "id": "6af0771b0000000003017751",
+      "title": "小米18fold一个月下线屏幕自爆",
+      "author": "Danny",
+      "published_date_china": "2026-11-08",
+      "brand": "小米18 Fold",
+      "category": "故障自述",
+      "research_note": "小米用户报告购机一个月后折叠中线开裂；原因与普遍发生率未获核验。",
+      "reading_tier": "较长正文",
+      "topics": [
+        "维修/保障/耐用"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6af0771b0000000003017751",
+      "queries": [
+        "小米18 Fold",
+        "小米18fold 缺点",
+        "小米18fold 拍照 折痕"
+      ]
+    },
+    {
+      "number": 30,
+      "id": "6aa42bb900000000110381c6",
+      "title": "小米18fold 安全下车",
+      "author": "车老湿",
+      "published_date_china": "2026-09-12",
+      "brand": "小米18 Fold",
+      "category": "购机价格分享",
+      "research_note": "购入激活半日的小米16+512二手机，不等于全新渠道裸机价。",
+      "reading_tier": "短评或问答",
+      "topics": [],
+      "url": "https://www.xiaohongshu.com/explore/6aa42bb900000000110381c6",
+      "queries": [
+        "小米18 Fold",
+        "小米18fold 续航 适配"
+      ]
+    },
+    {
+      "number": 31,
+      "id": "6a81dfe000000000270227ce",
+      "title": "华为Pura X Max几周后的使用感受",
+      "author": "小小林陆要进步",
+      "published_date_china": "2026-08-17",
+      "brand": "华为Pura X Max",
+      "category": "自述体验",
+      "research_note": "华为外屏按钮被裁切、部分内屏只放大布局；视频和报表体验较好。",
+      "reading_tier": "较长正文",
+      "topics": [
+        "应用/系统适配"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6a81dfe000000000270227ce",
+      "queries": [
+        "华为 Pura X Max",
+        "Pura X Max 缺点",
+        "Pura X Max 使用体验"
+      ]
+    },
+    {
+      "number": 32,
+      "id": "6a1835250000000035022e12",
+      "title": "华为Pura X Max使用感受分享",
+      "author": "孙小妹0211",
+      "published_date_china": "2026-05-28",
+      "brand": "华为Pura X Max",
+      "category": "自述体验",
+      "research_note": "华为阅读与拍照获肯定，作者提接听电话、微信提醒和企业应用功能差异。",
+      "reading_tier": "较长正文",
+      "topics": [
+        "应用/系统适配",
+        "握持/机身",
+        "影像/视频通话"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6a1835250000000035022e12",
+      "queries": [
+        "华为 Pura X Max",
+        "Pura X Max 缺点",
+        "Pura X Max 续航 适配",
+        "Pura X Max 使用体验"
+      ]
+    },
+    {
+      "number": 33,
+      "id": "6b07daf6000000002303fb84",
+      "title": "三台阔折叠，我先看10999的小米",
+      "author": "九号同学",
+      "published_date_china": "2026-11-26",
+      "brand": "两机均涉及",
+      "category": "参数导购",
+      "research_note": "按预算及展开频次推荐，厚度数值与其他来源有差异，未采为硬规格。",
+      "reading_tier": "较长正文",
+      "topics": [
+        "应用/系统适配",
+        "握持/机身",
+        "续航/充电",
+        "价格/保值"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6b07daf6000000002303fb84",
+      "queries": [
+        "华为 Pura X Max",
+        "小米18fold 续航 适配",
+        "小米18fold 华为pura x max 对比",
+        "小米18fold 拍照 折痕"
+      ]
+    },
+    {
+      "number": 34,
+      "id": "69fde89d0000000038036b49",
+      "title": "为啥就没人说Pura X Max的缺点呢？",
+      "author": "田杰（涉外家事律师）",
+      "published_date_china": "2026-05-08",
+      "brand": "华为Pura X Max",
+      "category": "自述体验",
+      "research_note": "华为外屏卡片容纳与字体大小不合作者习惯，认为价值在展开后。",
+      "reading_tier": "较长正文",
+      "topics": [
+        "应用/系统适配"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/69fde89d0000000038036b49",
+      "queries": [
+        "Pura X Max 缺点",
+        "Pura X Max 续航 适配",
+        "Pura X Max 拍照 折痕",
+        "Pura X Max 使用体验"
+      ]
+    },
+    {
+      "number": 35,
+      "id": "6ae53abf000000001202c366",
+      "title": "（无标题）",
+      "author": "小艺科技",
+      "published_date_china": "2026-10-31",
+      "brand": "小米18 Fold",
+      "category": "转述观点",
+      "research_note": "转述他人小米流畅度评价，未进行本人对比测试。",
+      "reading_tier": "短评或问答",
+      "topics": [],
+      "url": "https://www.xiaohongshu.com/explore/6ae53abf000000001202c366",
+      "queries": [
+        "小米18 Fold",
+        "小米18fold 续航 适配"
+      ]
+    },
+    {
+      "number": 36,
+      "id": "6aa26cfd000000002802b3dd",
+      "title": "小米18fold到手！",
+      "author": "十一个瓜瓜",
+      "published_date_china": "2026-09-10",
+      "brand": "小米18 Fold",
+      "category": "自述体验",
+      "research_note": "小米屏幕与常用应用流畅获好评；游戏温度为个人观察，优惠限特定门店。",
+      "reading_tier": "较长正文",
+      "topics": [
+        "应用/系统适配",
+        "影像/视频通话",
+        "折痕/屏幕观感",
+        "温度/发热",
+        "价格/保值"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6aa26cfd000000002802b3dd",
+      "queries": [
+        "小米18 Fold",
+        "小米18fold 缺点",
+        "小米18fold 续航 适配",
+        "小米18fold 拍照 折痕"
+      ]
+    },
+    {
+      "number": 37,
+      "id": "69f0e6770000000036030822",
+      "title": "HUAWEI pura x max已使用三天，随便问！",
+      "author": "仙儿🎀",
+      "published_date_china": "2026-04-29",
+      "brand": "华为Pura X Max",
+      "category": "购机分享",
+      "research_note": "华为典藏版首发用户分享配色和保障购买，缺少具体功能实测。",
+      "reading_tier": "较长正文",
+      "topics": [
+        "维修/保障/耐用"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/69f0e6770000000036030822",
+      "queries": [
+        "Pura X Max 缺点",
+        "Pura X Max 续航 适配",
+        "Pura X Max 拍照 折痕",
+        "Pura X Max 使用体验"
+      ]
+    },
+    {
+      "number": 38,
+      "id": "6a20d1ca0000000007011b0f",
+      "title": "华为pura x MAX好用吗",
+      "author": "不加辣",
+      "published_date_china": "2026-06-04",
+      "brand": "华为Pura X Max",
+      "category": "选购问答",
+      "research_note": "因旧手机续航衰退考虑华为，询问典藏版差异。",
+      "reading_tier": "短评或问答",
+      "topics": [
+        "续航/充电"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6a20d1ca0000000007011b0f",
+      "queries": [
+        "华为 Pura X Max",
+        "Pura X Max 续航 适配"
+      ]
+    },
+    {
+      "number": 39,
+      "id": "6ac0247d0000000014003752",
+      "title": "华为、小米、三星，全都转向短宽型折叠屏",
+      "author": "互联网大爆料",
+      "published_date_china": "2026-10-03",
+      "brand": "两机均涉及",
+      "category": "参数导购",
+      "research_note": "概述几家短宽折叠路线，没有实际续航或故障测试。",
+      "reading_tier": "较长正文",
+      "topics": [],
+      "url": "https://www.xiaohongshu.com/explore/6ac0247d0000000014003752",
+      "queries": [
+        "小米18 Fold",
+        "小米18fold 华为pura x max 对比"
+      ]
+    },
+    {
+      "number": 40,
+      "id": "6aa65643000000002502eb8d",
+      "title": "相差5000元，差别在哪里？",
+      "author": "桑榆",
+      "published_date_china": "2026-09-13",
+      "brand": "华为Pura X Max",
+      "category": "参数导购",
+      "research_note": "主要比较华为与苹果，不能视为小米和华为的直接对比实测。",
+      "reading_tier": "较长正文",
+      "topics": [
+        "握持/机身",
+        "影像/视频通话",
+        "续航/充电"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6aa65643000000002502eb8d",
+      "queries": [
+        "华为 Pura X Max"
+      ]
+    },
+    {
+      "number": 41,
+      "id": "69f073fd0000000035024b6c",
+      "title": "预定的Pura X MAX终于拿到了",
+      "author": "小红薯2FFEF146",
+      "published_date_china": "2026-04-28",
+      "brand": "华为Pura X Max",
+      "category": "自述体验",
+      "research_note": "华为大屏讨喜但机身比预想宽，建议小手配带支架保护壳。",
+      "reading_tier": "较长正文",
+      "topics": [
+        "握持/机身"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/69f073fd0000000035024b6c",
+      "queries": [
+        "华为 Pura X Max",
+        "Pura X Max 续航 适配"
+      ]
+    },
+    {
+      "number": 42,
+      "id": "6ad9b019000000003102c97c",
+      "title": "折叠屏买哪个？纠结党看这张图就够了",
+      "author": "早上坏",
+      "published_date_china": "2026-10-22",
+      "brand": "华为Pura X Max",
+      "category": "选购讨论",
+      "research_note": "简述华为不同折叠形态的场景，缺少具体测量。",
+      "reading_tier": "较长正文",
+      "topics": [
+        "影像/视频通话"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6ad9b019000000003102c97c",
+      "queries": [
+        "华为 Pura X Max"
+      ]
+    },
+    {
+      "number": 43,
+      "id": "6a83fcdb0000000008010860",
+      "title": "华为pura x max用后感受",
+      "author": "Han",
+      "published_date_china": "2026-08-18",
+      "brand": "华为Pura X Max",
+      "category": "自述体验",
+      "research_note": "华为视频与分屏满意，但作者轻度使用也感到掉电快。",
+      "reading_tier": "较长正文",
+      "topics": [
+        "续航/充电"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6a83fcdb0000000008010860",
+      "queries": [
+        "华为 Pura X Max",
+        "Pura X Max 缺点",
+        "Pura X Max 使用体验"
+      ]
+    },
+    {
+      "number": 44,
+      "id": "6ad5df91000000002902ce30",
+      "title": "很想换小米18fold，但是先不买了",
+      "author": "啊哈",
+      "published_date_china": "2026-10-19",
+      "brand": "小米18 Fold",
+      "category": "选购讨论",
+      "research_note": "已有小米18 Pro用户考虑换折叠，尚无购后体验。",
+      "reading_tier": "较长正文",
+      "topics": [],
+      "url": "https://www.xiaohongshu.com/explore/6ad5df91000000002902ce30",
+      "queries": [
+        "小米18 Fold",
+        "小米18fold 续航 适配"
+      ]
+    },
+    {
+      "number": 45,
+      "id": "6ace03a2000000001b01fcda",
+      "title": "\"果粉第一次纠结！",
+      "author": "粉红色的天空",
+      "published_date_china": "2026-10-14",
+      "brand": "华为Pura X Max",
+      "category": "选购讨论",
+      "research_note": "门店外观印象积极，信号优势属于听说与求证。",
+      "reading_tier": "较长正文",
+      "topics": [],
+      "url": "https://www.xiaohongshu.com/explore/6ace03a2000000001b01fcda",
+      "queries": [
+        "Pura X Max 续航 适配",
+        "Pura X Max 拍照 折痕"
+      ]
+    },
+    {
+      "number": 46,
+      "id": "6ab0aa7d0000000012036091",
+      "title": "Pura X max新机到手就有问题",
+      "author": "云恋天空",
+      "published_date_china": "2026-09-21",
+      "brand": "华为Pura X Max",
+      "category": "问题已缓解自述",
+      "research_note": "华为升级后相机黑屏，作者称恢复出厂设置解决，不记作持续故障。",
+      "reading_tier": "较长正文",
+      "topics": [
+        "影像/视频通话",
+        "维修/保障/耐用"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6ab0aa7d0000000012036091",
+      "queries": [
+        "Pura X Max 缺点",
+        "Pura X Max 拍照 折痕"
+      ]
+    },
+    {
+      "number": 47,
+      "id": "6ab8bf07000000000a023f86",
+      "title": "吐槽一下这个18fold",
+      "author": "三天打鱼不晒网【行万里路看深深版】",
+      "published_date_china": "2026-09-27",
+      "brand": "小米18 Fold",
+      "category": "自述体验",
+      "research_note": "小米付款输入与外屏显示受限，WPS登录、壳膜摩擦及续航受批评；分屏游戏认可。",
+      "reading_tier": "较长正文",
+      "topics": [
+        "应用/系统适配",
+        "影像/视频通话",
+        "价格/保值"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6ab8bf07000000000a023f86",
+      "queries": [
+        "小米18fold 缺点",
+        "小米18fold 续航 适配",
+        "小米18fold 拍照 折痕"
+      ]
+    },
+    {
+      "number": 48,
+      "id": "6a9eb0d9000000000d026cb7",
+      "title": "为什么小米18 Fold卖到万元，争议这么大？",
+      "author": "科技问到底",
+      "published_date_china": "2026-09-07",
+      "brand": "小米18 Fold",
+      "category": "价格观点",
+      "research_note": "主张看市场检验万元定位，未提供数据或测试。",
+      "reading_tier": "短评或问答",
+      "topics": [],
+      "url": "https://www.xiaohongshu.com/explore/6a9eb0d9000000000d026cb7",
+      "queries": [
+        "小米18 Fold",
+        "小米18fold 缺点"
+      ]
+    },
+    {
+      "number": 49,
+      "id": "69e60800000000001b0239ec",
+      "title": "puraxmax上手",
+      "author": "UNCLE",
+      "published_date_china": "2026-04-20",
+      "brand": "华为Pura X Max",
+      "category": "门店体验",
+      "research_note": "华为折痕观感及大屏平板登录受认可，宽度和售价有顾虑。",
+      "reading_tier": "较长正文",
+      "topics": [
+        "应用/系统适配",
+        "折痕/屏幕观感",
+        "价格/保值"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/69e60800000000001b0239ec",
+      "queries": [
+        "华为 Pura X Max",
+        "Pura X Max 缺点"
+      ]
+    },
+    {
+      "number": 50,
+      "id": "6ac6324e000000001b023327",
+      "title": "华为Pura X Max第二天后悔了",
+      "author": "小李很奈斯",
+      "published_date_china": "2026-10-07",
+      "brand": "华为Pura X Max",
+      "category": "自述体验",
+      "research_note": "华为侧边指纹支付不合原苹果用户习惯，并非证明支付功能不可用。",
+      "reading_tier": "较长正文",
+      "topics": [],
+      "url": "https://www.xiaohongshu.com/explore/6ac6324e000000001b023327",
+      "queries": [
+        "华为 Pura X Max",
+        "Pura X Max 缺点",
+        "Pura X Max 使用体验"
+      ]
+    },
+    {
+      "number": 51,
+      "id": "6ad0e5710000000001009451",
+      "title": "（无标题）",
+      "author": "伊刚姨戆以港",
+      "published_date_china": "2026-10-15",
+      "brand": "小米18 Fold",
+      "category": "自述体验",
+      "research_note": "小米页面裁切、支付与游戏开合切屏受批评；看书与游戏大屏有优势。",
+      "reading_tier": "较长正文",
+      "topics": [
+        "应用/系统适配",
+        "握持/机身"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6ad0e5710000000001009451",
+      "queries": [
+        "小米18fold 缺点",
+        "小米18fold 续航 适配",
+        "小米18fold 华为pura x max 对比",
+        "小米18fold 拍照 折痕"
+      ]
+    },
+    {
+      "number": 52,
+      "id": "6aaf58e600000000120005a3",
+      "title": "感觉小米 18 Fold 要成了",
+      "author": "能醉天涯万里人",
+      "published_date_china": "2026-09-20",
+      "brand": "小米18 Fold",
+      "category": "观点/求助",
+      "research_note": "根据评论氛围判断产品，另求AR膜；不作性能证据。",
+      "reading_tier": "较长正文",
+      "topics": [],
+      "url": "https://www.xiaohongshu.com/explore/6aaf58e600000000120005a3",
+      "queries": [
+        "小米18 Fold",
+        "小米18fold 续航 适配"
+      ]
+    },
+    {
+      "number": 53,
+      "id": "6af81148000000002b0264aa",
+      "title": "14年果粉转华为用的习惯吗",
+      "author": "海瑟翻翻",
+      "published_date_china": "2026-11-14",
+      "brand": "华为Pura X Max",
+      "category": "自述体验",
+      "research_note": "转华为后小游戏适配与壳价不合预期。",
+      "reading_tier": "较长正文",
+      "topics": [
+        "应用/系统适配",
+        "价格/保值"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6af81148000000002b0264aa",
+      "queries": [
+        "Pura X Max 缺点",
+        "Pura X Max 续航 适配",
+        "Pura X Max 使用体验"
+      ]
+    },
+    {
+      "number": 54,
+      "id": "6ab0e55a000000003101c270",
+      "title": "华为pura x max 苹果转华为 正在适应中",
+      "author": "吃羊肉吗",
+      "published_date_china": "2026-09-21",
+      "brand": "华为Pura X Max",
+      "category": "自述体验",
+      "research_note": "华为屏幕、拍照和WPS分屏好评，外屏字体及原CarPlay习惯不易迁移。",
+      "reading_tier": "较长正文",
+      "topics": [
+        "影像/视频通话",
+        "续航/充电",
+        "折痕/屏幕观感"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6ab0e55a000000003101c270",
+      "queries": [
+        "华为 Pura X Max",
+        "Pura X Max 续航 适配",
+        "Pura X Max 使用体验"
+      ]
+    },
+    {
+      "number": 55,
+      "id": "6b0aa495000000001b01edef",
+      "title": "如今这折叠屏越来越卷，Pura X Max 倒是有自",
+      "author": "汉堡包",
+      "published_date_china": "2026-11-28",
+      "brand": "华为Pura X Max",
+      "category": "自述体验",
+      "research_note": "华为PDF、双屏取景与手写用途明确，续航积极；未核验是否商业合作。",
+      "reading_tier": "较长正文",
+      "topics": [
+        "握持/机身",
+        "影像/视频通话",
+        "续航/充电",
+        "折痕/屏幕观感"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6b0aa495000000001b01edef",
+      "queries": [
+        "Pura X Max 拍照 折痕"
+      ]
+    },
+    {
+      "number": 56,
+      "id": "69ed9979000000001f006cdb",
+      "title": "哭了🥹，本来想保护起来，结果多此一举",
+      "author": "橘花",
+      "published_date_china": "2026-04-26",
+      "brand": "华为Pura X Max",
+      "category": "问题已缓解自述",
+      "research_note": "华为贴后盖膜后开合受阻，作者称撕膜后恢复；不是直接证明铰链故障。",
+      "reading_tier": "较长正文",
+      "topics": [],
+      "url": "https://www.xiaohongshu.com/explore/69ed9979000000001f006cdb",
+      "queries": [
+        "Pura X Max 缺点",
+        "Pura X Max 拍照 折痕"
+      ]
+    },
+    {
+      "number": 57,
+      "id": "6abc903c000000000a026cd4",
+      "title": "小米18Fold避雷",
+      "author": "🐷你好运",
+      "published_date_china": "2026-09-30",
+      "brand": "小米18 Fold",
+      "category": "自述体验",
+      "research_note": "小米特斯拉应用和车控、壳膜干涉及售后遭投诉，未验证归因。",
+      "reading_tier": "较长正文",
+      "topics": [
+        "应用/系统适配",
+        "续航/充电",
+        "维修/保障/耐用"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6abc903c000000000a026cd4",
+      "queries": [
+        "小米18fold 缺点",
+        "小米18fold 续航 适配",
+        "小米18fold 拍照 折痕"
+      ]
+    },
+    {
+      "number": 58,
+      "id": "6affa3d7000000002b03180f",
+      "title": "（已到手）要不要换小米18fold",
+      "author": "momomo",
+      "published_date_china": "2026-11-20",
+      "brand": "两机均涉及",
+      "category": "选购讨论",
+      "research_note": "双微信、1TB、旅行和小米汽车兼容为选购重点，主要是购前诉求。",
+      "reading_tier": "较长正文",
+      "topics": [
+        "应用/系统适配",
+        "影像/视频通话"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6affa3d7000000002b03180f",
+      "queries": [
+        "小米18fold 续航 适配",
+        "小米18fold 华为pura x max 对比"
+      ]
+    },
+    {
+      "number": 59,
+      "id": "6a90f14d000000000400a079",
+      "title": "Puraxmax体验1个多月 欢迎提问",
+      "author": "肉球今天又胖了～",
+      "published_date_china": "2026-08-28",
+      "brand": "华为Pura X Max",
+      "category": "简短自述",
+      "research_note": "苹果转华为一月余作为主力，主观认为顺滑满意。",
+      "reading_tier": "短评或问答",
+      "topics": [],
+      "url": "https://www.xiaohongshu.com/explore/6a90f14d000000000400a079",
+      "queries": [
+        "华为 Pura X Max",
+        "Pura X Max 缺点",
+        "Pura X Max 续航 适配",
+        "Pura X Max 使用体验"
+      ]
+    },
+    {
+      "number": 60,
+      "id": "6ad07dde0000000015004d3e",
+      "title": "（无标题）",
+      "author": "高桥凉介",
+      "published_date_china": "2026-10-15",
+      "brand": "小米18 Fold",
+      "category": "价格观点",
+      "research_note": "认为小米价格下跌，未提供可核实价格条件。",
+      "reading_tier": "短评或问答",
+      "topics": [
+        "价格/保值"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6ad07dde0000000015004d3e",
+      "queries": [
+        "小米18 Fold",
+        "小米18fold 续航 适配"
+      ]
+    },
+    {
+      "number": 61,
+      "id": "6aaa28fe0000000028003982",
+      "title": "小米18fold日常使用体验",
+      "author": "伟塔🍋🍵",
+      "published_date_china": "2026-09-16",
+      "brand": "小米18 Fold",
+      "category": "自述体验",
+      "research_note": "小米日常略热但续航满意，跑分未达宣传值，应用适配评价一般。",
+      "reading_tier": "较长正文",
+      "topics": [
+        "应用/系统适配",
+        "续航/充电",
+        "温度/发热"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6aaa28fe0000000028003982",
+      "queries": [
+        "小米18 Fold",
+        "小米18fold 续航 适配"
+      ]
+    },
+    {
+      "number": 62,
+      "id": "6a3209cb00000000110175a3",
+      "title": "（无标题）",
+      "author": "铭哥的数码说",
+      "published_date_china": "2026-06-17",
+      "brand": "华为Pura X Max",
+      "category": "征集反馈",
+      "research_note": "邀请华为用户列不满点，正文没有具体问题。",
+      "reading_tier": "短评或问答",
+      "topics": [],
+      "url": "https://www.xiaohongshu.com/explore/6a3209cb00000000110175a3",
+      "queries": [
+        "Pura X Max 缺点",
+        "Pura X Max 续航 适配"
+      ]
+    },
+    {
+      "number": 63,
+      "id": "6abe4df70000000018013d5f",
+      "title": "小米18 Fold：硬件不错，软件拉完",
+      "author": "数码狗叫官",
+      "published_date_china": "2026-10-01",
+      "brand": "两机均涉及",
+      "category": "自述体验",
+      "research_note": "认可小米性能续航及转轴，批评应用、扬声器位置、折痕和影像；情绪强烈。",
+      "reading_tier": "较长正文",
+      "topics": [
+        "应用/系统适配",
+        "握持/机身",
+        "影像/视频通话",
+        "续航/充电",
+        "折痕/屏幕观感",
+        "温度/发热"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6abe4df70000000018013d5f",
+      "queries": [
+        "小米18fold 缺点",
+        "Pura X Max 续航 适配"
+      ]
+    },
+    {
+      "number": 64,
+      "id": "6ac48ec7000000001303c20d",
+      "title": "华为Pura X Max 一个月深度使用记录",
+      "author": "多多的幸福生活",
+      "published_date_china": "2026-10-06",
+      "brand": "华为Pura X Max",
+      "category": "自述体验",
+      "research_note": "华为AI办公、影像、主题与信号评价积极；能下载苹果App的说法不采信。",
+      "reading_tier": "较长正文",
+      "topics": [
+        "应用/系统适配",
+        "影像/视频通话",
+        "折痕/屏幕观感"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6ac48ec7000000001303c20d",
+      "queries": [
+        "Pura X Max 拍照 折痕"
+      ]
+    },
+    {
+      "number": 65,
+      "id": "6ad9cc67000000002403a8f7",
+      "title": "四大折阔叠屏同台，强光下折痕实拍",
+      "author": "梵希数码",
+      "published_date_china": "2026-10-22",
+      "brand": "两机均涉及",
+      "category": "素材转述",
+      "research_note": "四机折痕素材被明确标注为转发且新旧不同，不能判折痕排名。",
+      "reading_tier": "较长正文",
+      "topics": [
+        "握持/机身",
+        "影像/视频通话",
+        "续航/充电",
+        "折痕/屏幕观感"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6ad9cc67000000002403a8f7",
+      "queries": [
+        "小米18fold 华为pura x max 对比",
+        "Pura X Max 拍照 折痕",
+        "小米18fold 拍照 折痕"
+      ]
+    },
+    {
+      "number": 66,
+      "id": "6aa2a0ff000000000b034628",
+      "title": "小米18 Fold一万多值得买吗？求真实建议",
+      "author": "健康第一",
+      "published_date_china": "2026-09-10",
+      "brand": "小米18 Fold",
+      "category": "选购讨论",
+      "research_note": "学生预算与万元定价顾虑，无实际用机结论。",
+      "reading_tier": "较长正文",
+      "topics": [
+        "价格/保值"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6aa2a0ff000000000b034628",
+      "queries": [
+        "小米18fold 续航 适配",
+        "小米18fold 华为pura x max 对比"
+      ]
+    },
+    {
+      "number": 67,
+      "id": "69fd97b2000000003501fb32",
+      "title": "给我一个不买华为pura x max的理由[捂脸R][",
+      "author": "sunny小耳朵的幸福",
+      "published_date_china": "2026-05-08",
+      "brand": "华为Pura X Max",
+      "category": "选购问答",
+      "research_note": "外观心动但预算受限，尚未提供使用结果。",
+      "reading_tier": "短评或问答",
+      "topics": [
+        "价格/保值"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/69fd97b2000000003501fb32",
+      "queries": [
+        "华为 Pura X Max",
+        "Pura X Max 缺点"
+      ]
+    },
+    {
+      "number": 68,
+      "id": "6a09c86600000000380356e7",
+      "title": "Puraxmax折痕",
+      "author": "爱喝咸汤爱放醋",
+      "published_date_china": "2026-05-17",
+      "brand": "华为Pura X Max",
+      "category": "屏幕求助",
+      "research_note": "询问华为折痕两侧触感不一致是否正常，未有诊断。",
+      "reading_tier": "短评或问答",
+      "topics": [
+        "折痕/屏幕观感"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6a09c86600000000380356e7",
+      "queries": [
+        "Pura X Max 拍照 折痕"
+      ]
+    },
+    {
+      "number": 69,
+      "id": "6aa3eff3000000002b0275ef",
+      "title": "纠结疯！小米18Fold还是华为Pura X Max😭",
+      "author": "吸吸芋圆",
+      "published_date_china": "2026-09-11",
+      "brand": "两机均涉及",
+      "category": "选购讨论",
+      "research_note": "希望用于微信、追剧及王者，在两机之间求建议。",
+      "reading_tier": "较长正文",
+      "topics": [
+        "应用/系统适配"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6aa3eff3000000002b0275ef",
+      "queries": [
+        "小米18fold 续航 适配",
+        "小米18fold 华为pura x max 对比"
+      ]
+    },
+    {
+      "number": 70,
+      "id": "6adda6990000000031025a29",
+      "title": "小米折叠屏",
+      "author": "巨浪老头",
+      "published_date_china": "2026-10-25",
+      "brand": "小米18 Fold",
+      "category": "故障自述",
+      "research_note": "代伴侣报告小米内屏损坏，称多次沟通后换新；未见独立故障鉴定。",
+      "reading_tier": "较长正文",
+      "topics": [
+        "维修/保障/耐用"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6adda6990000000031025a29",
+      "queries": [
+        "小米18fold 缺点",
+        "小米18fold 拍照 折痕"
+      ]
+    },
+    {
+      "number": 71,
+      "id": "6aafaf90000000002a027828",
+      "title": "小米18Fold已上手体验，聊聊感受",
+      "author": "蔡生生",
+      "published_date_china": "2026-09-20",
+      "brand": "小米18 Fold",
+      "category": "门店体验",
+      "research_note": "小米配色、分屏和轻薄认可，属于短时门店印象。",
+      "reading_tier": "较长正文",
+      "topics": [
+        "应用/系统适配",
+        "握持/机身",
+        "影像/视频通话",
+        "折痕/屏幕观感"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6aafaf90000000002a027828",
+      "queries": [
+        "小米18fold 缺点"
+      ]
+    },
+    {
+      "number": 72,
+      "id": "69edc3c900000000350247da",
+      "title": "Pura X Max 拔草了！",
+      "author": "洛伊",
+      "published_date_china": "2026-04-26",
+      "brand": "华为Pura X Max",
+      "category": "门店/印象",
+      "research_note": "作者因华为厚度、亮度及缺少所需原生App放弃，缺少测量条件。",
+      "reading_tier": "较长正文",
+      "topics": [
+        "应用/系统适配",
+        "折痕/屏幕观感"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/69edc3c900000000350247da",
+      "queries": [
+        "Pura X Max 缺点",
+        "Pura X Max 续航 适配"
+      ]
+    },
+    {
+      "number": 73,
+      "id": "6a22a82a0000000006036312",
+      "title": "Pura x max唯一的缺点！！",
+      "author": "阿布崽",
+      "published_date_china": "2026-06-05",
+      "brand": "华为Pura X Max",
+      "category": "自述体验",
+      "research_note": "华为流畅与折叠好评，但对充电速度和续航不满意。",
+      "reading_tier": "较长正文",
+      "topics": [
+        "续航/充电"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6a22a82a0000000006036312",
+      "queries": [
+        "Pura X Max 缺点",
+        "Pura X Max 续航 适配"
+      ]
+    },
+    {
+      "number": 74,
+      "id": "69f9e07a000000001f002723",
+      "title": "华为pura xmax 上手十天总结！",
+      "author": "婧Sophia",
+      "published_date_china": "2026-05-05",
+      "brand": "华为Pura X Max",
+      "category": "自述体验",
+      "research_note": "华为影像、信号满意，国外应用及车控工作流受限，仍双持苹果。",
+      "reading_tier": "较长正文",
+      "topics": [
+        "应用/系统适配",
+        "影像/视频通话",
+        "续航/充电"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/69f9e07a000000001f002723",
+      "queries": [
+        "华为 Pura X Max",
+        "Pura X Max 使用体验"
+      ]
+    },
+    {
+      "number": 75,
+      "id": "6ab104d500000000370383fa",
+      "title": "📱 小米18Fold 一周使用感受|苹果双持",
+      "author": "吉川妮春子_Luffy🔥",
+      "published_date_china": "2026-09-21",
+      "brand": "两机均涉及",
+      "category": "自述体验",
+      "research_note": "小米平板登录、娱乐与轻薄适合双持；小程序、抬起亮屏及拍照存在遗憾。",
+      "reading_tier": "较长正文",
+      "topics": [
+        "应用/系统适配",
+        "握持/机身",
+        "影像/视频通话",
+        "续航/充电",
+        "折痕/屏幕观感",
+        "温度/发热"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6ab104d500000000370383fa",
+      "queries": [
+        "小米18fold 缺点",
+        "小米18fold 续航 适配",
+        "小米18fold 华为pura x max 对比"
+      ]
+    },
+    {
+      "number": 76,
+      "id": "69fb646c000000001b0202af",
+      "title": "华为purexmax 一周真实感受",
+      "author": "站在桥上看＊＊",
+      "published_date_china": "2026-05-06",
+      "brand": "华为Pura X Max",
+      "category": "自述体验",
+      "research_note": "华为宽度和售价有顾虑，重度续航吃紧，佳明连接及微信功能有缺口；属于早期版本。",
+      "reading_tier": "较长正文",
+      "topics": [
+        "应用/系统适配",
+        "握持/机身",
+        "影像/视频通话",
+        "续航/充电",
+        "维修/保障/耐用",
+        "价格/保值"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/69fb646c000000001b0202af",
+      "queries": [
+        "Pura X Max 缺点",
+        "Pura X Max 续航 适配"
+      ]
+    },
+    {
+      "number": 77,
+      "id": "6aa65641000000002803bdac",
+      "title": "小米18 fold到手说说缺点",
+      "author": "大福",
+      "published_date_china": "2026-09-13",
+      "brand": "小米18 Fold",
+      "category": "自述体验",
+      "research_note": "小米拍照、发热、FPS握持、输入法及保护壳不合作者预期。",
+      "reading_tier": "较长正文",
+      "topics": [
+        "握持/机身",
+        "影像/视频通话",
+        "续航/充电",
+        "温度/发热",
+        "维修/保障/耐用"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6aa65641000000002803bdac",
+      "queries": [
+        "小米18fold 缺点",
+        "小米18fold 续航 适配"
+      ]
+    },
+    {
+      "number": 78,
+      "id": "6ae86366000000003602085b",
+      "title": "从14pro换到18fold一个月，这次小米做对了",
+      "author": "旷野之息",
+      "published_date_china": "2026-11-02",
+      "brand": "小米18 Fold",
+      "category": "自述体验",
+      "research_note": "小米一个月后看视频、信号与续航满意，仍提相机一般及小程序瑕疵。",
+      "reading_tier": "较长正文",
+      "topics": [
+        "应用/系统适配",
+        "握持/机身",
+        "影像/视频通话",
+        "续航/充电",
+        "折痕/屏幕观感",
+        "价格/保值"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6ae86366000000003602085b",
+      "queries": [
+        "小米18fold 续航 适配",
+        "小米18fold 拍照 折痕"
+      ]
+    },
+    {
+      "number": 79,
+      "id": "6a7c8b13000000002c003326",
+      "title": "华为puraxmax使用后续",
+      "author": "🌽🌽🌽🌽🌽🌽🌽🌽",
+      "published_date_china": "2026-08-12",
+      "brand": "华为Pura X Max",
+      "category": "自述体验",
+      "research_note": "华为主题分屏好评，但作者重度两充、外屏发热、人像与直板体验有落差。",
+      "reading_tier": "较长正文",
+      "topics": [
+        "应用/系统适配",
+        "影像/视频通话",
+        "续航/充电",
+        "温度/发热"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6a7c8b13000000002c003326",
+      "queries": [
+        "Pura X Max 缺点",
+        "Pura X Max 续航 适配"
+      ]
+    },
+    {
+      "number": 80,
+      "id": "6a2d0d61000000001702bd49",
+      "title": "我的阔折叠屏幕。。",
+      "author": "🌰black humour🤙",
+      "published_date_china": "2026-06-13",
+      "brand": "华为Pura X Max",
+      "category": "自述体验",
+      "research_note": "华为内屏反复出现对称印痕，作者称售后认为正常；未验证成因。",
+      "reading_tier": "较长正文",
+      "topics": [
+        "折痕/屏幕观感"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6a2d0d61000000001702bd49",
+      "queries": [
+        "Pura X Max 拍照 折痕"
+      ]
+    },
+    {
+      "number": 81,
+      "id": "6a9fca3400000000110355b8",
+      "title": "小米史上最贵手机，高管：卖爆了！",
+      "author": "赛博次方",
+      "published_date_china": "2026-09-08",
+      "brand": "小米18 Fold",
+      "category": "资讯/观点",
+      "research_note": "讨论小米首销与万元定位，销量和技术数字不以此帖为认证依据。",
+      "reading_tier": "较长正文",
+      "topics": [
+        "握持/机身",
+        "续航/充电",
+        "价格/保值"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6a9fca3400000000110355b8",
+      "queries": [
+        "小米18 Fold"
+      ]
+    },
+    {
+      "number": 82,
+      "id": "6aae4d47000000002803081b",
+      "title": "终究还是退了",
+      "author": "不露锋",
+      "published_date_china": "2026-09-19",
+      "brand": "小米18 Fold",
+      "category": "自述体验",
+      "research_note": "小米展开体验满意，但因外屏短宽和握持不适退货。",
+      "reading_tier": "较长正文",
+      "topics": [
+        "握持/机身"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6aae4d47000000002803081b",
+      "queries": [
+        "小米18fold 缺点",
+        "小米18fold 续航 适配",
+        "小米18fold 拍照 折痕"
+      ]
+    },
+    {
+      "number": 83,
+      "id": "6ab4d27e000000001402e01d",
+      "title": "蹲一个折叠屏便携编码真实体验",
+      "author": "包子小屋",
+      "published_date_china": "2026-09-24",
+      "brand": "小米18 Fold",
+      "category": "选购讨论",
+      "research_note": "关心远程桌面写代码，没有目标机实用结论。",
+      "reading_tier": "较长正文",
+      "topics": [
+        "握持/机身"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6ab4d27e000000001402e01d",
+      "queries": [
+        "小米18fold 续航 适配",
+        "小米18fold 拍照 折痕"
+      ]
+    },
+    {
+      "number": 84,
+      "id": "69e891300000000023021c92",
+      "title": "Pura X Max 为什么敢卖这个价？",
+      "author": "现实数码君",
+      "published_date_china": "2026-04-22",
+      "brand": "华为Pura X Max",
+      "category": "泛化宣传",
+      "research_note": "对华为高端体验作笼统肯定，缺少可核查场景与测量。",
+      "reading_tier": "较长正文",
+      "topics": [
+        "握持/机身",
+        "价格/保值"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/69e891300000000023021c92",
+      "queries": [
+        "华为 Pura X Max",
+        "Pura X Max 缺点"
+      ]
+    },
+    {
+      "number": 85,
+      "id": "6aaebb5f00000000280328f1",
+      "title": "小米 18 fold 你没心 一些基本的东西退化了",
+      "author": "星星leo",
+      "published_date_china": "2026-09-20",
+      "brand": "小米18 Fold",
+      "category": "自述体验",
+      "research_note": "小米性能续航认可，前摄及微信视频质量、充电和扬声器位置遭批评。",
+      "reading_tier": "较长正文",
+      "topics": [
+        "应用/系统适配",
+        "影像/视频通话",
+        "续航/充电"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6aaebb5f00000000280328f1",
+      "queries": [
+        "小米18fold 缺点",
+        "小米18fold 拍照 折痕"
+      ]
+    },
+    {
+      "number": 86,
+      "id": "6a7eff28000000002803220a",
+      "title": "（无标题）",
+      "author": "爱吃锅包肉💭",
+      "published_date_china": "2026-08-14",
+      "brand": "华为Pura X Max",
+      "category": "选购问答",
+      "research_note": "询问华为是否值得购买，无实际体验细节。",
+      "reading_tier": "短评或问答",
+      "topics": [],
+      "url": "https://www.xiaohongshu.com/explore/6a7eff28000000002803220a",
+      "queries": [
+        "Pura X Max 缺点",
+        "Pura X Max 续航 适配"
+      ]
+    },
+    {
+      "number": 87,
+      "id": "6aaa09d9000000002b003d82",
+      "title": "（无标题）",
+      "author": "金大师",
+      "published_date_china": "2026-09-16",
+      "brand": "小米18 Fold",
+      "category": "自述体验",
+      "research_note": "小米硬件与流畅满意，电话界面和主题不完善，常用应用尚可接受。",
+      "reading_tier": "较长正文",
+      "topics": [
+        "应用/系统适配",
+        "折痕/屏幕观感"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6aaa09d9000000002b003d82",
+      "queries": [
+        "小米18 Fold",
+        "小米18fold 续航 适配"
+      ]
+    },
+    {
+      "number": 88,
+      "id": "6aa21c67000000002901b99e",
+      "title": "iPoneDuo对小米18Fold，尺寸几乎一样",
+      "author": "雷诺数码小屋",
+      "published_date_china": "2026-09-10",
+      "brand": "小米18 Fold",
+      "category": "参数转述",
+      "research_note": "主要对比小米与苹果外形，不是小米和华为同条件测试。",
+      "reading_tier": "较长正文",
+      "topics": [
+        "握持/机身"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6aa21c67000000002901b99e",
+      "queries": [
+        "小米18 Fold"
+      ]
+    },
+    {
+      "number": 89,
+      "id": "6a02f2ae000000003503a731",
+      "title": "华为Pura X max折痕这么明显么!",
+      "author": "midsummer",
+      "published_date_china": "2026-05-12",
+      "brand": "华为Pura X Max",
+      "category": "自述体验",
+      "research_note": "华为用户认为两周后折痕明显，售后对屏幕可用情况下处理有分歧。",
+      "reading_tier": "较长正文",
+      "topics": [
+        "折痕/屏幕观感",
+        "维修/保障/耐用"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6a02f2ae000000003503a731",
+      "queries": [
+        "Pura X Max 拍照 折痕"
+      ]
+    },
+    {
+      "number": 90,
+      "id": "6a069794000000000603245e",
+      "title": "帮你测 Pura X Max 兼容性",
+      "author": "NovoS",
+      "published_date_china": "2026-05-15",
+      "brand": "华为Pura X Max",
+      "category": "自述体验",
+      "research_note": "华为用户提出帮测软件，自身感觉微信及小程序展开体验欠佳。",
+      "reading_tier": "较长正文",
+      "topics": [
+        "应用/系统适配"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6a069794000000000603245e",
+      "queries": [
+        "Pura X Max 缺点",
+        "Pura X Max 续航 适配",
+        "Pura X Max 使用体验"
+      ]
+    },
+    {
+      "number": 91,
+      "id": "6ad8bbea000000002403d10d",
+      "title": "xiaomi 18fold优化反馈",
+      "author": "鲨鱼公考辣椒法考",
+      "published_date_china": "2026-10-21",
+      "brand": "小米18 Fold",
+      "category": "自述体验",
+      "research_note": "小米公众号、美团、抖音、聊天方向与任务栏适配有具体反馈。",
+      "reading_tier": "较长正文",
+      "topics": [
+        "应用/系统适配"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6ad8bbea000000002403d10d",
+      "queries": [
+        "小米18fold 缺点",
+        "小米18fold 续航 适配",
+        "小米18fold 拍照 折痕"
+      ]
+    },
+    {
+      "number": 92,
+      "id": "6a4c6ccb0000000021009bf5",
+      "title": "（无标题）",
+      "author": "早起的哈欠鱼🐟",
+      "published_date_china": "2026-07-07",
+      "brand": "华为Pura X Max",
+      "category": "征集反馈",
+      "research_note": "征集华为折痕照片，不据标题判断真实深度。",
+      "reading_tier": "短评或问答",
+      "topics": [
+        "折痕/屏幕观感"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6a4c6ccb0000000021009bf5",
+      "queries": [
+        "Pura X Max 拍照 折痕"
+      ]
+    },
+    {
+      "number": 93,
+      "id": "6af06c7b000000000e00d5b5",
+      "title": "小米18 Fold ｜20个日常使用技巧",
+      "author": "小羊数码",
+      "published_date_china": "2026-11-08",
+      "brand": "小米18 Fold",
+      "category": "教程转述",
+      "research_note": "整理小米分屏、AI与互联技巧；不将宣传路径当成功能实测。",
+      "reading_tier": "较长正文",
+      "topics": [
+        "应用/系统适配"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6af06c7b000000000e00d5b5",
+      "queries": [
+        "小米18 Fold",
+        "小米18fold 续航 适配"
+      ]
+    },
+    {
+      "number": 94,
+      "id": "6adc1d7c0000000031026b51",
+      "title": "小米18fold贴了磨砂膜的折痕效果，仅供参考",
+      "author": "小橘李咪咪的日常",
+      "published_date_china": "2026-10-24",
+      "brand": "小米18 Fold",
+      "category": "自述尝试",
+      "research_note": "小米内屏磨砂膜弱化视觉折痕但损害作者感知清晰度；不是官方贴膜建议。",
+      "reading_tier": "较长正文",
+      "topics": [
+        "折痕/屏幕观感"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6adc1d7c0000000031026b51",
+      "queries": [
+        "小米18fold 拍照 折痕"
+      ]
+    },
+    {
+      "number": 95,
+      "id": "6adb3215000000002c016dd2",
+      "title": "不明白，折叠屏手机为啥要没折痕？",
+      "author": "午夜不睡说个机",
+      "published_date_china": "2026-10-23",
+      "brand": "华为Pura X Max",
+      "category": "素材观点",
+      "research_note": "转发熄屏折痕图片，不能据此确立跨机排名。",
+      "reading_tier": "较长正文",
+      "topics": [
+        "折痕/屏幕观感"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6adb3215000000002c016dd2",
+      "queries": [
+        "Pura X Max 拍照 折痕"
+      ]
+    },
+    {
+      "number": 96,
+      "id": "6a9a4cfb000000002902f92a",
+      "title": "关于小米18 Fold阔折叠的看法",
+      "author": "AKING",
+      "published_date_china": "2026-09-04",
+      "brand": "小米18 Fold",
+      "category": "历史观点",
+      "research_note": "据历代小米折叠支持情况担忧长期维护，不等于本代后续已确定停更。",
+      "reading_tier": "较长正文",
+      "topics": [
+        "应用/系统适配"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6a9a4cfb000000002902f92a",
+      "queries": [
+        "小米18fold 缺点",
+        "小米18fold 续航 适配"
+      ]
+    },
+    {
+      "number": 97,
+      "id": "6aa35d6b0000000026023ab9",
+      "title": "小米18fold使用了一周，说说我的感受",
+      "author": "超同学搞机",
+      "published_date_china": "2026-09-11",
+      "brand": "小米18 Fold",
+      "category": "自述体验/参数",
+      "research_note": "小米一周体验认可大屏与续航，夹带未独立核验跑分及实验数字。",
+      "reading_tier": "较长正文",
+      "topics": [
+        "应用/系统适配",
+        "握持/机身",
+        "影像/视频通话",
+        "续航/充电",
+        "折痕/屏幕观感"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6aa35d6b0000000026023ab9",
+      "queries": [
+        "小米18fold 续航 适配",
+        "小米18fold 拍照 折痕"
+      ]
+    },
+    {
+      "number": 98,
+      "id": "6a2dafed00000000070252db",
+      "title": "🍎全家桶用户被爸妈按头购入华为Pure X Max",
+      "author": "珂同学",
+      "published_date_china": "2026-06-14",
+      "brand": "华为Pura X Max",
+      "category": "购机分享",
+      "research_note": "原苹果生态用户获家人资助买华为，初步看剧满意，仍在适应。",
+      "reading_tier": "较长正文",
+      "topics": [
+        "价格/保值"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6a2dafed00000000070252db",
+      "queries": [
+        "华为 Pura X Max",
+        "Pura X Max 使用体验"
+      ]
+    },
+    {
+      "number": 99,
+      "id": "6adc118b000000002d0064eb",
+      "title": "华为pura x max折痕",
+      "author": "小笨鱼.",
+      "published_date_china": "2026-10-24",
+      "brand": "华为Pura X Max",
+      "category": "屏幕求助",
+      "research_note": "华为两日新机有额外竖痕疑问，未证实是膜还是屏幕故障。",
+      "reading_tier": "较长正文",
+      "topics": [
+        "折痕/屏幕观感"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6adc118b000000002d0064eb",
+      "queries": [
+        "Pura X Max 拍照 折痕"
+      ]
+    },
+    {
+      "number": 100,
+      "id": "6aa3463400000000260149a6",
+      "title": "（无标题）",
+      "author": "奶糖数码",
+      "published_date_china": "2026-09-11",
+      "brand": "两机均涉及",
+      "category": "设计观点",
+      "research_note": "比较小米D形与华为对称外屏，面积效率属于作者解释，未作测量。",
+      "reading_tier": "较长正文",
+      "topics": [],
+      "url": "https://www.xiaohongshu.com/explore/6aa3463400000000260149a6",
+      "queries": [
+        "小米18fold 华为pura x max 对比"
+      ]
+    },
+    {
+      "number": 101,
+      "id": "6ae4d34f0000000019002a18",
+      "title": "Xiaomi 18 Fold⚠️HUAWEI Pura X Max",
+      "author": "萱芸琉🐈",
+      "published_date_china": "2026-10-31",
+      "brand": "两机均涉及",
+      "category": "选购讨论",
+      "research_note": "苹果生态用户在两机之间纠结多分屏、配色、色彩与穿戴兼容。",
+      "reading_tier": "较长正文",
+      "topics": [
+        "影像/视频通话",
+        "维修/保障/耐用",
+        "价格/保值"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6ae4d34f0000000019002a18",
+      "queries": [
+        "小米18fold 华为pura x max 对比"
+      ]
+    },
+    {
+      "number": 102,
+      "id": "6ac38359000000001203597c",
+      "title": "（无标题）",
+      "author": "xhslj",
+      "published_date_china": "2026-10-05",
+      "brand": "小米18 Fold",
+      "category": "故障自述",
+      "research_note": "小米用户称有信号但断网，运营商及售后结论存在分歧，未独立复现。",
+      "reading_tier": "较长正文",
+      "topics": [
+        "维修/保障/耐用"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6ac38359000000001203597c",
+      "queries": [
+        "小米18fold 缺点"
+      ]
+    },
+    {
+      "number": 103,
+      "id": "6ab1e8970000000034016961",
+      "title": "华为pure x max 用了一天半用后感",
+      "author": "蹦波儿霸",
+      "published_date_china": "2026-09-22",
+      "brand": "华为Pura X Max",
+      "category": "自述体验",
+      "research_note": "华为备用机用户批评音频、长焦处理延迟与容器登录，认可系统流畅。",
+      "reading_tier": "较长正文",
+      "topics": [
+        "应用/系统适配",
+        "影像/视频通话",
+        "续航/充电"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6ab1e8970000000034016961",
+      "queries": [
+        "Pura X Max 缺点"
+      ]
+    },
+    {
+      "number": 104,
+      "id": "69eb4e5f000000003502d93e",
+      "title": "今日开售！先阔一步！",
+      "author": "华为终端",
+      "published_date_china": "2026-04-25",
+      "brand": "华为Pura X Max",
+      "category": "品牌发布",
+      "research_note": "华为终端开售宣传，不归为普通用户体验。",
+      "reading_tier": "短评或问答",
+      "topics": [],
+      "url": "https://www.xiaohongshu.com/explore/69eb4e5f000000003502d93e",
+      "queries": [
+        "华为 Pura X Max"
+      ]
+    },
+    {
+      "number": 105,
+      "id": "6aab542c0000000026021e19",
+      "title": "小米18fold主观体验，非黑非粉，理性探讨，",
+      "author": "只要牛肉不要粥",
+      "published_date_china": "2026-09-17",
+      "brand": "两机均涉及",
+      "category": "自述体验",
+      "research_note": "小米内屏、折痕与分屏好评，纵向应用、扬声器及主题欠完善，更偏好双持。",
+      "reading_tier": "较长正文",
+      "topics": [
+        "应用/系统适配",
+        "握持/机身",
+        "续航/充电",
+        "折痕/屏幕观感"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6aab542c0000000026021e19",
+      "queries": [
+        "小米18fold 缺点"
+      ]
+    },
+    {
+      "number": 106,
+      "id": "6a2a26a8000000001503e988",
+      "title": "Pura X Max 使用30天 净赚 -3000",
+      "author": "圆圆",
+      "published_date_china": "2026-06-11",
+      "brand": "华为Pura X Max",
+      "category": "自述体验",
+      "research_note": "华为用户一月后转回直板，充电发热与壳支架不便；回收损失是个案。",
+      "reading_tier": "较长正文",
+      "topics": [
+        "应用/系统适配",
+        "握持/机身",
+        "续航/充电"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6a2a26a8000000001503e988",
+      "queries": [
+        "Pura X Max 缺点"
+      ]
+    },
+    {
+      "number": 107,
+      "id": "6a9ea4ab000000002902f4f1",
+      "title": "10999-15999元！小米18 Fold不得卖爆？！",
+      "author": "一薪一亿",
+      "published_date_china": "2026-09-07",
+      "brand": "小米18 Fold",
+      "category": "参数导购",
+      "research_note": "转述小米价格、内存和卖点，未提供独立性能验证。",
+      "reading_tier": "较长正文",
+      "topics": [
+        "应用/系统适配",
+        "握持/机身",
+        "影像/视频通话",
+        "续航/充电",
+        "价格/保值"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6a9ea4ab000000002902f4f1",
+      "queries": [
+        "小米18 Fold"
+      ]
+    },
+    {
+      "number": 108,
+      "id": "6aa423a20000000028029ffb",
+      "title": "小米18 Fold对比华为Pura X Max",
+      "author": "隔壁老黑",
+      "published_date_china": "2026-09-11",
+      "brand": "两机均涉及",
+      "category": "设计观点",
+      "research_note": "围绕两机外屏角形状展开审美讨论，不能判定综合体验高低。",
+      "reading_tier": "较长正文",
+      "topics": [],
+      "url": "https://www.xiaohongshu.com/explore/6aa423a20000000028029ffb",
+      "queries": [
+        "小米18fold 华为pura x max 对比"
+      ]
+    },
+    {
+      "number": 109,
+      "id": "69e61f8e0000000023021696",
+      "title": "purex max可惜了，要是Android就完美了！",
+      "author": "BBBOND",
+      "published_date_china": "2026-04-20",
+      "brand": "华为Pura X Max",
+      "category": "系统偏好",
+      "research_note": "认可华为尺寸质感，但希望用Android，未提供具体应用测试。",
+      "reading_tier": "较长正文",
+      "topics": [],
+      "url": "https://www.xiaohongshu.com/explore/69e61f8e0000000023021696",
+      "queries": [
+        "Pura X Max 缺点",
+        "Pura X Max 续航 适配"
+      ]
+    },
+    {
+      "number": 110,
+      "id": "6ac73067000000001c00d4cf",
+      "title": "puraXMax一人说一个缺点",
+      "author": "风乎舞雩",
+      "published_date_china": "2026-10-08",
+      "brand": "华为Pura X Max",
+      "category": "选购讨论",
+      "research_note": "希望验证华为高强度王者及内外屏续航，正文主要为问题。",
+      "reading_tier": "较长正文",
+      "topics": [
+        "应用/系统适配",
+        "握持/机身",
+        "续航/充电"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6ac73067000000001c00d4cf",
+      "queries": [
+        "Pura X Max 缺点"
+      ]
+    },
+    {
+      "number": 111,
+      "id": "6a78755a000000003302f81d",
+      "title": "再“无感”的折痕用久了依然明显",
+      "author": "做了只🦆",
+      "published_date_china": "2026-08-09",
+      "brand": "华为Pura X Max",
+      "category": "自述体验",
+      "research_note": "同作者新旧华为Max比较，三个月机折痕较新机明显，正常亮屏观感接近。",
+      "reading_tier": "较长正文",
+      "topics": [
+        "折痕/屏幕观感"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6a78755a000000003302f81d",
+      "queries": [
+        "Pura X Max 拍照 折痕"
+      ]
+    },
+    {
+      "number": 112,
+      "id": "6aa2d20e000000002603079a",
+      "title": "小米18fold体验",
+      "author": "DamnZlx",
+      "published_date_china": "2026-09-10",
+      "brand": "小米18 Fold",
+      "category": "自述体验",
+      "research_note": "小米横竖屏适配、系统手势及影像不足，作者仅推荐愿意折腾的爱好者。",
+      "reading_tier": "较长正文",
+      "topics": [
+        "应用/系统适配",
+        "握持/机身",
+        "影像/视频通话",
+        "续航/充电",
+        "温度/发热",
+        "价格/保值"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6aa2d20e000000002603079a",
+      "queries": [
+        "小米18fold 缺点",
+        "小米18fold 续航 适配"
+      ]
+    },
+    {
+      "number": 113,
+      "id": "69e8c393000000002202911f",
+      "title": "华为pura x max摸了以后啪啪打脸嘞",
+      "author": "ai_ni10000years",
+      "published_date_china": "2026-04-22",
+      "brand": "华为Pura X Max",
+      "category": "门店体验",
+      "research_note": "华为手感、打字与开合正面，已预定但长期软件仍待观察。",
+      "reading_tier": "较长正文",
+      "topics": [
+        "应用/系统适配",
+        "握持/机身"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/69e8c393000000002202911f",
+      "queries": [
+        "Pura X Max 缺点"
+      ]
+    },
+    {
+      "number": 114,
+      "id": "6aec80b7000000000e02cab9",
+      "title": "国产折叠屏销量排名来了，差距很大！",
+      "author": "🐚",
+      "published_date_china": "2026-11-05",
+      "brand": "两机均涉及",
+      "category": "销量转述",
+      "research_note": "转述折叠销量排名，缺少可复核口径，不以此推断可靠性或推荐优劣。",
+      "reading_tier": "较长正文",
+      "topics": [],
+      "url": "https://www.xiaohongshu.com/explore/6aec80b7000000000e02cab9",
+      "queries": [
+        "小米18fold 华为pura x max 对比"
+      ]
+    },
+    {
+      "number": 115,
+      "id": "6acc9daf000000001b01c962",
+      "title": "小米和华为两款阔折叠，哪个更好看？",
+      "author": "向晚科技",
+      "published_date_china": "2026-10-12",
+      "brand": "小米18 Fold",
+      "category": "简短上手",
+      "research_note": "主观觉得小米较轻，未作称重。",
+      "reading_tier": "短评或问答",
+      "topics": [
+        "握持/机身"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6acc9daf000000001b01c962",
+      "queries": [
+        "小米18fold 华为pura x max 对比"
+      ]
+    },
+    {
+      "number": 116,
+      "id": "6a0cef84000000003502c11f",
+      "title": "目前在用17pro想换pura x max。12G还是16G？",
+      "author": "画匠takashikid（康复版）",
+      "published_date_china": "2026-05-20",
+      "brand": "华为Pura X Max",
+      "category": "选购讨论",
+      "research_note": "华为轻办公用户询问12与16GB内存差异，没有实测对比。",
+      "reading_tier": "较长正文",
+      "topics": [
+        "应用/系统适配"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6a0cef84000000003502c11f",
+      "queries": [
+        "Pura X Max 缺点",
+        "Pura X Max 续航 适配"
+      ]
+    },
+    {
+      "number": 117,
+      "id": "69f35c6b000000002301d4cd",
+      "title": "华为purax Max使用感受",
+      "author": "不良的啊良",
+      "published_date_china": "2026-04-30",
+      "brand": "华为Pura X Max",
+      "category": "自述体验",
+      "research_note": "华为屏幕流畅及游戏视野好评，但云闪付裁切、异常发热和续航差。",
+      "reading_tier": "较长正文",
+      "topics": [
+        "应用/系统适配",
+        "影像/视频通话",
+        "续航/充电",
+        "折痕/屏幕观感",
+        "温度/发热"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/69f35c6b000000002301d4cd",
+      "queries": [
+        "Pura X Max 续航 适配"
+      ]
+    },
+    {
+      "number": 118,
+      "id": "6aa7595b000000002a02d50c",
+      "title": "小米18 Fold使用三天，已送走",
+      "author": "1直如此",
+      "published_date_china": "2026-09-14",
+      "brand": "两机均涉及",
+      "category": "自述体验",
+      "research_note": "用过两机后认为大字用户外屏受限；小米影像发热及小众应用不足。",
+      "reading_tier": "较长正文",
+      "topics": [
+        "应用/系统适配",
+        "影像/视频通话",
+        "温度/发热"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6aa7595b000000002a02d50c",
+      "queries": [
+        "小米18fold 缺点"
+      ]
+    },
+    {
+      "number": 119,
+      "id": "6af2cda900000000260251ea",
+      "title": "现在就在小米之家！急！",
+      "author": "点点是只倔驴",
+      "published_date_china": "2026-11-10",
+      "brand": "小米18 Fold",
+      "category": "选购问答",
+      "research_note": "门店购前征求意见，正文没有评测结论。",
+      "reading_tier": "短评或问答",
+      "topics": [],
+      "url": "https://www.xiaohongshu.com/explore/6af2cda900000000260251ea",
+      "queries": [
+        "小米18fold 缺点",
+        "小米18fold 续航 适配"
+      ]
+    },
+    {
+      "number": 120,
+      "id": "69f87794000000003501df09",
+      "title": "Pura X Max，你最关心的折痕问题",
+      "author": "数码宝贝",
+      "published_date_china": "2026-05-04",
+      "brand": "华为Pura X Max",
+      "category": "外观分享",
+      "research_note": "华为折痕与质感评价积极，但缺少使用时长与测量条件。",
+      "reading_tier": "较长正文",
+      "topics": [
+        "折痕/屏幕观感"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/69f87794000000003501df09",
+      "queries": [
+        "Pura X Max 拍照 折痕"
+      ]
+    },
+    {
+      "number": 121,
+      "id": "6aa29676000000002b01f61c",
+      "title": "这哪是手机，是徕卡的数码搭子",
+      "author": "爱拍照的Donna📷哈禄徕",
+      "published_date_china": "2026-09-10",
+      "brand": "小米18 Fold",
+      "category": "开箱分享",
+      "research_note": "小米轻薄、徕卡外观及新机折痕获好评，样张体验尚待后续。",
+      "reading_tier": "较长正文",
+      "topics": [
+        "影像/视频通话",
+        "折痕/屏幕观感"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6aa29676000000002b01f61c",
+      "queries": [
+        "小米18fold 拍照 折痕"
+      ]
+    },
+    {
+      "number": 122,
+      "id": "6ad61233000000002603a8ae",
+      "title": "关于小米18fold用了1个多月的感受",
+      "author": "07",
+      "published_date_china": "2026-10-19",
+      "brand": "小米18 Fold",
+      "category": "自述体验",
+      "research_note": "小米一月后系统顺滑，适配个人评分较高；不把个人评分当客观量表。",
+      "reading_tier": "较长正文",
+      "topics": [
+        "应用/系统适配"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6ad61233000000002603a8ae",
+      "queries": [
+        "小米18fold 缺点",
+        "小米18fold 续航 适配"
+      ]
+    },
+    {
+      "number": 123,
+      "id": "6ab163100000000034018326",
+      "title": "最终使用感受",
+      "author": "不擅长捉弄的西片同学",
+      "published_date_china": "2026-09-22",
+      "brand": "小米18 Fold",
+      "category": "自述体验",
+      "research_note": "小米续航、做工和折痕满意，软件适配及后续维护是主要保留意见。",
+      "reading_tier": "较长正文",
+      "topics": [
+        "应用/系统适配",
+        "影像/视频通话",
+        "续航/充电",
+        "折痕/屏幕观感",
+        "价格/保值"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6ab163100000000034018326",
+      "queries": [
+        "小米18fold 缺点",
+        "小米18fold 续航 适配"
+      ]
+    },
+    {
+      "number": 124,
+      "id": "6a0b1986000000000800043d",
+      "title": "华为阔折叠puraxmax 的续航到底如何呢？",
+      "author": "想好叫什么了吗",
+      "published_date_china": "2026-05-18",
+      "brand": "华为Pura X Max",
+      "category": "自述体验",
+      "research_note": "华为主要用外屏时一天一充满意，展开游戏视频更耗电。",
+      "reading_tier": "较长正文",
+      "topics": [
+        "续航/充电"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6a0b1986000000000800043d",
+      "queries": [
+        "Pura X Max 续航 适配"
+      ]
+    },
+    {
+      "number": 125,
+      "id": "69fd45030000000035024812",
+      "title": "Puraxmax半月使用反馈",
+      "author": "香煎小排西兰花",
+      "published_date_china": "2026-05-08",
+      "brand": "华为Pura X Max",
+      "category": "自述体验",
+      "research_note": "华为单手沉且操作不便，部分应用闪退；电量尚可，内屏质感好。",
+      "reading_tier": "较长正文",
+      "topics": [
+        "应用/系统适配",
+        "握持/机身",
+        "续航/充电",
+        "折痕/屏幕观感"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/69fd45030000000035024812",
+      "queries": [
+        "Pura X Max 缺点",
+        "Pura X Max 使用体验"
+      ]
+    },
+    {
+      "number": 126,
+      "id": "6aabebf90000000026009581",
+      "title": "小米18fold使用后续",
+      "author": "哦耶777",
+      "published_date_china": "2026-09-17",
+      "brand": "小米18 Fold",
+      "category": "自述体验",
+      "research_note": "小米便携续航契合需求，前后摄发灰与保护壳选择仍待改善。",
+      "reading_tier": "较长正文",
+      "topics": [
+        "应用/系统适配",
+        "握持/机身",
+        "影像/视频通话",
+        "续航/充电",
+        "折痕/屏幕观感",
+        "温度/发热"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6aabebf90000000026009581",
+      "queries": [
+        "小米18fold 缺点"
+      ]
+    },
+    {
+      "number": 127,
+      "id": "69edcd940000000036033bfa",
+      "title": "华为pura x max用了一天",
+      "author": "王掌柜",
+      "published_date_china": "2026-04-26",
+      "brand": "华为Pura X Max",
+      "category": "自述体验",
+      "research_note": "华为首日主流应用与中等使用续航评价积极，时长未按统一条件控制。",
+      "reading_tier": "较长正文",
+      "topics": [
+        "应用/系统适配",
+        "续航/充电"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/69edcd940000000036033bfa",
+      "queries": [
+        "Pura X Max 续航 适配"
+      ]
+    },
+    {
+      "number": 128,
+      "id": "6ab8c1e00000000015001e17",
+      "title": "冲动消费买了华为pura x max",
+      "author": "失言与浪",
+      "published_date_china": "2026-09-27",
+      "brand": "华为Pura X Max",
+      "category": "自述体验",
+      "research_note": "华为原生UI、AI和续航满意，但容器依赖及细节功能导致作者卖出。",
+      "reading_tier": "较长正文",
+      "topics": [
+        "应用/系统适配",
+        "握持/机身",
+        "续航/充电"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6ab8c1e00000000015001e17",
+      "queries": [
+        "华为 Pura X Max"
+      ]
+    },
+    {
+      "number": 129,
+      "id": "69fd2e1c00000000380362c3",
+      "title": "刚买两天的puraxmax折痕",
+      "author": "momo😅",
+      "published_date_china": "2026-05-08",
+      "brand": "华为Pura X Max",
+      "category": "屏幕求助",
+      "research_note": "华为新机折痕处文字与视频变形疑问，未获得诊断。",
+      "reading_tier": "较长正文",
+      "topics": [
+        "折痕/屏幕观感"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/69fd2e1c00000000380362c3",
+      "queries": [
+        "Pura X Max 拍照 折痕"
+      ]
+    },
+    {
+      "number": 130,
+      "id": "6a62bea2000000000f01f304",
+      "title": "避雷帖～华为纯血鸿蒙～pura x max （1）",
+      "author": "减肥精",
+      "published_date_china": "2026-07-24",
+      "brand": "华为Pura X Max",
+      "category": "自述体验",
+      "research_note": "华为用户发起问题合集，重点为软件及售后协调，正文暂无逐项复现。",
+      "reading_tier": "较长正文",
+      "topics": [
+        "应用/系统适配",
+        "维修/保障/耐用"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6a62bea2000000000f01f304",
+      "queries": [
+        "Pura X Max 缺点",
+        "Pura X Max 使用体验"
+      ]
+    },
+    {
+      "number": 131,
+      "id": "6aa262610000000026038c96",
+      "title": "小米18fold已到手",
+      "author": "姚、小弩",
+      "published_date_china": "2026-09-10",
+      "brand": "小米18 Fold",
+      "category": "自述体验",
+      "research_note": "小米流畅与折痕好评，等待更多主题；从Ultra转入后影像不满意。",
+      "reading_tier": "较长正文",
+      "topics": [
+        "应用/系统适配",
+        "握持/机身",
+        "影像/视频通话",
+        "折痕/屏幕观感"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6aa262610000000026038c96",
+      "queries": [
+        "小米18fold 拍照 折痕"
+      ]
+    },
+    {
+      "number": 132,
+      "id": "6af2ca54000000001c033d4b",
+      "title": "华为一周3.87万，小米3300，到底输在哪?",
+      "author": "momo",
+      "published_date_china": "2026-11-10",
+      "brand": "两机均涉及",
+      "category": "销量转述",
+      "research_note": "引用两款单周销量，不能将热度视为体验或故障率证据。",
+      "reading_tier": "较长正文",
+      "topics": [],
+      "url": "https://www.xiaohongshu.com/explore/6af2ca54000000001c033d4b",
+      "queries": [
+        "小米18fold 华为pura x max 对比"
+      ]
+    },
+    {
+      "number": 133,
+      "id": "69f4820d000000002301f703",
+      "title": "华为pura x max购入一周体验",
+      "author": "99%",
+      "published_date_china": "2026-05-01",
+      "brand": "华为Pura X Max",
+      "category": "自述体验",
+      "research_note": "华为看盘、漫画与握持适合作者，作者观察新机初期掉电后趋稳。",
+      "reading_tier": "较长正文",
+      "topics": [
+        "应用/系统适配",
+        "续航/充电",
+        "价格/保值"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/69f4820d000000002301f703",
+      "queries": [
+        "Pura X Max 续航 适配"
+      ]
+    },
+    {
+      "number": 134,
+      "id": "6ac6fb88000000001203e9a3",
+      "title": "小米18fold你没事吧",
+      "author": "到底是谁想上班啊",
+      "published_date_china": "2026-10-08",
+      "brand": "小米18 Fold",
+      "category": "自述体验",
+      "research_note": "小米发小红书时输入框被键盘挤压，内外屏均有可见行数过少反馈。",
+      "reading_tier": "较长正文",
+      "topics": [
+        "应用/系统适配"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6ac6fb88000000001203e9a3",
+      "queries": [
+        "小米18fold 缺点"
+      ]
+    },
+    {
+      "number": 135,
+      "id": "6aab461b000000000b03607c",
+      "title": "小米18fold咋这样",
+      "author": "milk33",
+      "published_date_china": "2026-09-17",
+      "brand": "小米18 Fold",
+      "category": "自述体验",
+      "research_note": "小米人像和风景发灰，作者求相机调校方法，属于风格及成片体验。",
+      "reading_tier": "较长正文",
+      "topics": [
+        "影像/视频通话"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6aab461b000000000b03607c",
+      "queries": [
+        "小米18fold 拍照 折痕"
+      ]
+    },
+    {
+      "number": 136,
+      "id": "6ad02bf0000000001203842c",
+      "title": "pura x max使用感受",
+      "author": "用户20250515123456",
+      "published_date_china": "2026-10-15",
+      "brand": "华为Pura X Max",
+      "category": "自述体验",
+      "research_note": "华为分屏办公和长焦受肯定，续航、外屏发热与户外亮度一般。",
+      "reading_tier": "较长正文",
+      "topics": [
+        "应用/系统适配",
+        "影像/视频通话",
+        "续航/充电",
+        "折痕/屏幕观感",
+        "温度/发热",
+        "维修/保障/耐用",
+        "价格/保值"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6ad02bf0000000001203842c",
+      "queries": [
+        "Pura X Max 续航 适配"
+      ]
+    },
+    {
+      "number": 137,
+      "id": "6aae6de7000000001001c1ed",
+      "title": "（无标题）",
+      "author": "热美式☕",
+      "published_date_china": "2026-09-19",
+      "brand": "华为Pura X Max",
+      "category": "自述体验",
+      "research_note": "华为用户连续玩机发热且不满意视频通话成像。",
+      "reading_tier": "较长正文",
+      "topics": [
+        "影像/视频通话",
+        "温度/发热"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6aae6de7000000001001c1ed",
+      "queries": [
+        "Pura X Max 缺点"
+      ]
+    },
+    {
+      "number": 138,
+      "id": "6a2d83100000000007010b73",
+      "title": "（无标题）",
+      "author": "小栀子9883",
+      "published_date_china": "2026-06-14",
+      "brand": "华为Pura X Max",
+      "category": "故障/屏幕求助",
+      "research_note": "华为用户称镜头进灰换机后，折痕处又见白色褶皱；未独立诊断。",
+      "reading_tier": "较长正文",
+      "topics": [
+        "折痕/屏幕观感",
+        "维修/保障/耐用"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6a2d83100000000007010b73",
+      "queries": [
+        "Pura X Max 拍照 折痕"
+      ]
+    },
+    {
+      "number": 139,
+      "id": "6aa429060000000028038648",
+      "title": "10.1更新华为pura x max和小米18fold都买啦",
+      "author": "狂野羊羊",
+      "published_date_china": "2026-09-12",
+      "brand": "两机均涉及",
+      "category": "两机自述对比",
+      "research_note": "家庭双机用户称小米更小、折痕较浅；同款游戏小米更热，广电登录更新后恢复。",
+      "reading_tier": "较长正文",
+      "topics": [
+        "应用/系统适配",
+        "握持/机身",
+        "折痕/屏幕观感",
+        "温度/发热",
+        "维修/保障/耐用"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6aa429060000000028038648",
+      "queries": [
+        "小米18fold 华为pura x max 对比"
+      ]
+    },
+    {
+      "number": 140,
+      "id": "6adb1639000000003103a2e9",
+      "title": "（无标题）",
+      "author": "苹果黑科技",
+      "published_date_china": "2026-10-23",
+      "brand": "小米18 Fold",
+      "category": "设计观点",
+      "research_note": "主要比较苹果与小米D形屏及横竖UI，没有华为同条件测试。",
+      "reading_tier": "较长正文",
+      "topics": [
+        "握持/机身"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6adb1639000000003103a2e9",
+      "queries": [
+        "小米18fold 缺点",
+        "小米18fold 续航 适配"
+      ]
+    },
+    {
+      "number": 141,
+      "id": "6a9fe7900000000012036fbc",
+      "title": "小米18Fold对比华为Pura X Max！真敢！",
+      "author": "娜仙菇",
+      "published_date_china": "2026-09-08",
+      "brand": "两机均涉及",
+      "category": "参数观点",
+      "research_note": "小米性能和容量吸引作者，但影像与散热为形态取舍；未提供实测。",
+      "reading_tier": "较长正文",
+      "topics": [
+        "握持/机身",
+        "影像/视频通话",
+        "续航/充电"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6a9fe7900000000012036fbc",
+      "queries": [
+        "小米18fold 华为pura x max 对比"
+      ]
+    },
+    {
+      "number": 142,
+      "id": "6a7fdc910000000005032a76",
+      "title": "大阔折用满一个月，汇报一下近况",
+      "author": "日落",
+      "published_date_china": "2026-08-15",
+      "brand": "华为Pura X Max",
+      "category": "自述体验",
+      "research_note": "华为一月后用于看盘、游戏和主题，整体印象正面。",
+      "reading_tier": "较长正文",
+      "topics": [],
+      "url": "https://www.xiaohongshu.com/explore/6a7fdc910000000005032a76",
+      "queries": [
+        "Pura X Max 拍照 折痕"
+      ]
+    },
+    {
+      "number": 143,
+      "id": "6af6b3e4000000002b02a089",
+      "title": "用了十多年苹果，第一次换小米就被整无语了",
+      "author": "🐑",
+      "published_date_china": "2026-11-13",
+      "brand": "小米18 Fold",
+      "category": "自述体验",
+      "research_note": "小米用户称Apple Watch互联当时未适配，预计11月底更新；不能据此确认如今已上线。",
+      "reading_tier": "较长正文",
+      "topics": [
+        "应用/系统适配",
+        "维修/保障/耐用"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6af6b3e4000000002b02a089",
+      "queries": [
+        "小米18fold 缺点"
+      ]
+    },
+    {
+      "number": 144,
+      "id": "69ecb99f000000001a036f6b",
+      "title": "Pura x max 实机当日测试",
+      "author": "北宫玄昱",
+      "published_date_china": "2026-04-25",
+      "brand": "华为Pura X Max",
+      "category": "简短自述",
+      "research_note": "华为混合游戏视频六小时余后有余电，未给亮屏与网络条件。",
+      "reading_tier": "短评或问答",
+      "topics": [],
+      "url": "https://www.xiaohongshu.com/explore/69ecb99f000000001a036f6b",
+      "queries": [
+        "Pura X Max 续航 适配"
+      ]
+    },
+    {
+      "number": 145,
+      "id": "6ab1fa8c000000003400371f",
+      "title": "华为pura x max大家续航如何？",
+      "author": "柯南888",
+      "published_date_china": "2026-09-22",
+      "brand": "华为Pura X Max",
+      "category": "简短自述",
+      "research_note": "华为主要外屏使用也感到掉电快，称每日多充，未统一测量。",
+      "reading_tier": "短评或问答",
+      "topics": [
+        "续航/充电"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6ab1fa8c000000003400371f",
+      "queries": [
+        "Pura X Max 续航 适配"
+      ]
+    },
+    {
+      "number": 146,
+      "id": "6aa4d1e2000000002802f5aa",
+      "title": "现在折叠屏，折痕控制都这么好了吗",
+      "author": "灌饼数码",
+      "published_date_china": "2026-09-12",
+      "brand": "小米18 Fold",
+      "category": "短时体验",
+      "research_note": "小米外观与折痕认可，系统手势不合作者习惯，跨品牌比较未受控。",
+      "reading_tier": "较长正文",
+      "topics": [
+        "握持/机身",
+        "折痕/屏幕观感"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6aa4d1e2000000002802f5aa",
+      "queries": [
+        "小米18fold 拍照 折痕"
+      ]
+    },
+    {
+      "number": 147,
+      "id": "6ab3b438000000001500d0de",
+      "title": "Pura x max真是逮一个安利一个",
+      "author": "嗯奇",
+      "published_date_china": "2026-09-23",
+      "brand": "华为Pura X Max",
+      "category": "简短自述",
+      "research_note": "华为风景直出及小艺人像修图获好评，代拍比较未受控。",
+      "reading_tier": "短评或问答",
+      "topics": [
+        "影像/视频通话"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6ab3b438000000001500d0de",
+      "queries": [
+        "Pura X Max 拍照 折痕",
+        "Pura X Max 使用体验"
+      ]
+    },
+    {
+      "number": 148,
+      "id": "6a083dba000000000803e84b",
+      "title": "我愿称它为最完美的备用机｜华为puraxmax",
+      "author": "X77（限流版求放过）",
+      "published_date_china": "2026-05-16",
+      "brand": "华为Pura X Max",
+      "category": "自述体验",
+      "research_note": "华为平板登录与便利用途正面，作者称偶尔外屏触摸不灵。",
+      "reading_tier": "较长正文",
+      "topics": [
+        "应用/系统适配",
+        "续航/充电",
+        "价格/保值"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6a083dba000000000803e84b",
+      "queries": [
+        "Pura X Max 续航 适配"
+      ]
+    },
+    {
+      "number": 149,
+      "id": "6af27805000000002b034529",
+      "title": "截至10月25日阔折叠/中折叠单日销量数据",
+      "author": "老孙聊科技",
+      "published_date_china": "2026-11-10",
+      "brand": "两机均涉及",
+      "category": "销量转述",
+      "research_note": "混合首销与平销数据，不能用于可靠性或体验排名。",
+      "reading_tier": "较长正文",
+      "topics": [],
+      "url": "https://www.xiaohongshu.com/explore/6af27805000000002b034529",
+      "queries": [
+        "小米18fold 华为pura x max 对比"
+      ]
+    },
+    {
+      "number": 150,
+      "id": "6a9eb9780000000012002f07",
+      "title": "小米18 Fold，它到底贵在哪？",
+      "author": "不要被割",
+      "published_date_china": "2026-09-07",
+      "brand": "小米18 Fold",
+      "category": "成本推测",
+      "research_note": "估算小米物料与毛利，未给可核查采购依据，不用于成本结论。",
+      "reading_tier": "较长正文",
+      "topics": [
+        "价格/保值"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6a9eb9780000000012002f07",
+      "queries": [
+        "小米18 Fold"
+      ]
+    },
+    {
+      "number": 151,
+      "id": "6aa405df0000000012034c48",
+      "title": "小米18fold使用体验（真实）",
+      "author": "silver",
+      "published_date_china": "2026-09-11",
+      "brand": "小米18 Fold",
+      "category": "自述体验",
+      "research_note": "小米米家摄像头、微信与抖音布局及内摄受批评，支持购买但不满意系统。",
+      "reading_tier": "较长正文",
+      "topics": [
+        "应用/系统适配"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6aa405df0000000012034c48",
+      "queries": [
+        "小米18fold 缺点"
+      ]
+    },
+    {
+      "number": 152,
+      "id": "6afa92f0000000002903df62",
+      "title": "手机相机调用bug",
+      "author": "Kingfoo",
+      "published_date_china": "2026-11-16",
+      "brand": "小米18 Fold",
+      "category": "问题反馈",
+      "research_note": "小米4.0.26.0升级后第三方相机偏色重影个案，未复现或确认修复。",
+      "reading_tier": "短评或问答",
+      "topics": [
+        "应用/系统适配",
+        "影像/视频通话"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6afa92f0000000002903df62",
+      "queries": [
+        "小米18fold 拍照 折痕"
+      ]
+    },
+    {
+      "number": 153,
+      "id": "6ab4bbef000000001203f91b",
+      "title": "华为扩折叠电池续航咋样？？？",
+      "author": "つ阳小阳つ",
+      "published_date_china": "2026-09-24",
+      "brand": "华为Pura X Max",
+      "category": "选购问答",
+      "research_note": "询问华为电池续航，没有购后结论。",
+      "reading_tier": "短评或问答",
+      "topics": [
+        "续航/充电"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6ab4bbef000000001203f91b",
+      "queries": [
+        "Pura X Max 续航 适配"
+      ]
+    },
+    {
+      "number": 154,
+      "id": "6afc2424000000002903e73a",
+      "title": "差 5000 块，苹果和华为的折叠屏怎么选",
+      "author": "有點東西",
+      "published_date_china": "2026-11-17",
+      "brand": "华为Pura X Max",
+      "category": "参数导购",
+      "research_note": "比较华为与苹果价格和生态，含华为首次做折叠的错误说法，不采信此事实。",
+      "reading_tier": "较长正文",
+      "topics": [
+        "握持/机身",
+        "影像/视频通话",
+        "续航/充电",
+        "折痕/屏幕观感",
+        "价格/保值"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6afc2424000000002903e73a",
+      "queries": [
+        "华为 Pura X Max"
+      ]
+    },
+    {
+      "number": 155,
+      "id": "6aa95b6200000000260211c6",
+      "title": "小米18fold使用48小时总结",
+      "author": "西装定制小罗 -ritta",
+      "published_date_china": "2026-09-15",
+      "brand": "小米18 Fold",
+      "category": "简短自述",
+      "research_note": "小米使用48小时后总体满意，认为看电影文档方便。",
+      "reading_tier": "短评或问答",
+      "topics": [
+        "影像/视频通话"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6aa95b6200000000260211c6",
+      "queries": [
+        "小米18fold 拍照 折痕"
+      ]
+    },
+    {
+      "number": 156,
+      "id": "6a1c0aa700000000360196dd",
+      "title": "pura x max使用一个月感受",
+      "author": "一个粘豆包",
+      "published_date_china": "2026-05-31",
+      "brand": "华为Pura X Max",
+      "category": "自述体验",
+      "research_note": "华为阅读和观感满意，淘宝功能、主题发热与听筒位置需适应。",
+      "reading_tier": "较长正文",
+      "topics": [
+        "应用/系统适配",
+        "折痕/屏幕观感",
+        "温度/发热",
+        "维修/保障/耐用"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6a1c0aa700000000360196dd",
+      "queries": [
+        "Pura X Max 缺点"
+      ]
+    },
+    {
+      "number": 157,
+      "id": "6ad625d9000000002600bba8",
+      "title": "小米18fold续航很稳！",
+      "author": "怎么取名字才能不违规",
+      "published_date_china": "2026-10-19",
+      "brand": "小米18 Fold",
+      "category": "简短自述",
+      "research_note": "小米非游戏场景续航满意，未提供统一亮屏记录。",
+      "reading_tier": "短评或问答",
+      "topics": [
+        "应用/系统适配",
+        "续航/充电"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6ad625d9000000002600bba8",
+      "queries": [
+        "小米18fold 续航 适配"
+      ]
+    },
+    {
+      "number": 158,
+      "id": "6aa7c574000000001001f7d1",
+      "title": "#小米18fold #折叠屏",
+      "author": "闭眉思索",
+      "published_date_china": "2026-09-14",
+      "brand": "小米18 Fold",
+      "category": "配件求助",
+      "research_note": "小米原壳与外屏膜摩擦，正文又询问内屏撕膜，部位叙述混杂需核对。",
+      "reading_tier": "较长正文",
+      "topics": [],
+      "url": "https://www.xiaohongshu.com/explore/6aa7c574000000001001f7d1",
+      "queries": [
+        "小米18fold 拍照 折痕"
+      ]
+    },
+    {
+      "number": 159,
+      "id": "6a609162000000000401d292",
+      "title": "谁懂啊，手机电量终于回不去了",
+      "author": "12点后清醒",
+      "published_date_china": "2026-07-22",
+      "brand": "华为Pura X Max",
+      "category": "自述体验",
+      "research_note": "华为续航后续改善，但归因特定充电循环缺少验证，不推荐作为方法。",
+      "reading_tier": "较长正文",
+      "topics": [
+        "续航/充电"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6a609162000000000401d292",
+      "queries": [
+        "Pura X Max 续航 适配"
+      ]
+    },
+    {
+      "number": 160,
+      "id": "6aa7a398000000002a004d94",
+      "title": "小米18fold巨烫～小米客服欺骗不解决",
+      "author": "搁浅的翔儿",
+      "published_date_china": "2026-09-14",
+      "brand": "小米18 Fold",
+      "category": "自述体验",
+      "research_note": "小米用户投诉严重发热及售后抓日志后未解决，缺少统一测试条件。",
+      "reading_tier": "较长正文",
+      "topics": [
+        "温度/发热",
+        "维修/保障/耐用"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6aa7a398000000002a004d94",
+      "queries": [
+        "小米18fold 缺点",
+        "小米18fold 续航 适配"
+      ]
+    },
+    {
+      "number": 161,
+      "id": "6a436908000000001102fb11",
+      "title": "华为 pura x max",
+      "author": "Peter (2026 焕新版)",
+      "published_date_china": "2026-06-30",
+      "brand": "华为Pura X Max",
+      "category": "简短自述",
+      "research_note": "华为卖出用户列发热、适配和异响等不满，缺少逐项复现。",
+      "reading_tier": "短评或问答",
+      "topics": [
+        "应用/系统适配",
+        "价格/保值"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6a436908000000001102fb11",
+      "queries": [
+        "Pura X Max 缺点"
+      ]
+    },
+    {
+      "number": 162,
+      "id": "6aa053e400000000280328f1",
+      "title": "10999起，小米18Fold 还有救吗？",
+      "author": "唐长老KAI",
+      "published_date_china": "2026-09-09",
+      "brand": "小米18 Fold",
+      "category": "自述体验",
+      "research_note": "小米大屏剪辑和折痕好评，认为价格高；第一梯队排名属于个人判断。",
+      "reading_tier": "较长正文",
+      "topics": [
+        "影像/视频通话",
+        "折痕/屏幕观感",
+        "价格/保值"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6aa053e400000000280328f1",
+      "queries": [
+        "小米18fold 拍照 折痕"
+      ]
+    },
+    {
+      "number": 163,
+      "id": "6aa4141c000000002603077d",
+      "title": "阴阳帖｜差不多的手机有必要买两个吗😨",
+      "author": "喵坨子",
+      "published_date_china": "2026-09-11",
+      "brand": "两机均涉及",
+      "category": "两机自述对比",
+      "research_note": "家庭比较认为华为外观略好、小米轻薄且更合使用习惯。",
+      "reading_tier": "较长正文",
+      "topics": [
+        "握持/机身"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6aa4141c000000002603077d",
+      "queries": [
+        "小米18fold 华为pura x max 对比"
+      ]
+    },
+    {
+      "number": 164,
+      "id": "6af1e3370000000036019e95",
+      "title": "华为还是苹果？阔折叠手机销量大比拼",
+      "author": "变废为宝",
+      "published_date_china": "2026-11-09",
+      "brand": "两机均涉及",
+      "category": "销量转述",
+      "research_note": "按不同上市时长比较累计销量，不作产品推荐或故障率证据。",
+      "reading_tier": "较长正文",
+      "topics": [],
+      "url": "https://www.xiaohongshu.com/explore/6af1e3370000000036019e95",
+      "queries": [
+        "小米18fold 华为pura x max 对比"
+      ]
+    },
+    {
+      "number": 165,
+      "id": "6aa52437000000000d027d15",
+      "title": "简单的使用了几天小米18fold，决定写一个长",
+      "author": "华中大尾巴狼",
+      "published_date_china": "2026-09-12",
+      "brand": "小米18 Fold",
+      "category": "自述体验",
+      "research_note": "简述对小米购机满意，正文未展开具体长评依据。",
+      "reading_tier": "较长正文",
+      "topics": [],
+      "url": "https://www.xiaohongshu.com/explore/6aa52437000000000d027d15",
+      "queries": [
+        "小米18fold 缺点",
+        "小米18fold 续航 适配"
+      ]
+    },
+    {
+      "number": 166,
+      "id": "6ab7237300000000180394f9",
+      "title": "关于换了小米18fold的电量焦虑",
+      "author": "泽锦啊i",
+      "published_date_china": "2026-09-26",
+      "brand": "小米18 Fold",
+      "category": "简短自述",
+      "research_note": "小米稍重使用到傍晚余30%仍感焦虑，评价受个人预期影响。",
+      "reading_tier": "短评或问答",
+      "topics": [
+        "续航/充电"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6ab7237300000000180394f9",
+      "queries": [
+        "小米18fold 续航 适配"
+      ]
+    },
+    {
+      "number": 167,
+      "id": "6ac7573f00000000150177e8",
+      "title": "华为PuraXMax典藏版的用机感受",
+      "author": "釋ᰔᩚ",
+      "published_date_china": "2026-10-08",
+      "brand": "华为Pura X Max",
+      "category": "自述体验",
+      "research_note": "华为典藏新机四天热且耗电，售后判正常；用户体感不满意。",
+      "reading_tier": "较长正文",
+      "topics": [
+        "应用/系统适配",
+        "续航/充电",
+        "温度/发热",
+        "维修/保障/耐用"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6ac7573f00000000150177e8",
+      "queries": [
+        "Pura X Max 缺点"
+      ]
+    },
+    {
+      "number": 168,
+      "id": "6a539fc5000000001c025e83",
+      "title": "一人说一个华为pura x max典藏版的缺点",
+      "author": "╭宠辱不惊",
+      "published_date_china": "2026-07-12",
+      "brand": "华为Pura X Max",
+      "category": "选购/观点",
+      "research_note": "华为典藏影像、续航和价格担忧，求报价而非标准测试。",
+      "reading_tier": "较长正文",
+      "topics": [
+        "续航/充电",
+        "价格/保值"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6a539fc5000000001c025e83",
+      "queries": [
+        "Pura X Max 缺点"
+      ]
+    },
+    {
+      "number": 169,
+      "id": "6a9baf7500000000280303fa",
+      "title": "关于小米 18 Fold的一些信息及对比华为三星",
+      "author": "Harness",
+      "published_date_china": "2026-09-05",
+      "brand": "两机均涉及",
+      "category": "参数观点",
+      "research_note": "比较短宽形态、D形外屏与扬声器布局，处于发布前信息阶段。",
+      "reading_tier": "较长正文",
+      "topics": [
+        "应用/系统适配",
+        "握持/机身",
+        "影像/视频通话",
+        "续航/充电"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6a9baf7500000000280303fa",
+      "queries": [
+        "小米18fold 华为pura x max 对比"
+      ]
+    },
+    {
+      "number": 170,
+      "id": "69fbce870000000023006e8e",
+      "title": "华为Pura x Max 线下上手👀",
+      "author": "小邱的数码记录📝",
+      "published_date_china": "2026-05-07",
+      "brand": "华为Pura X Max",
+      "category": "门店体验",
+      "research_note": "华为Max宽厚但折痕观感进步，对比的是旧小米Fold4而非18 Fold。",
+      "reading_tier": "较长正文",
+      "topics": [
+        "握持/机身",
+        "影像/视频通话",
+        "折痕/屏幕观感"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/69fbce870000000023006e8e",
+      "queries": [
+        "Pura X Max 拍照 折痕"
+      ]
+    },
+    {
+      "number": 171,
+      "id": "6a4cc7ad0000000007012f45",
+      "title": "华为pura x max使用一周总结",
+      "author": "明遥数码圈",
+      "published_date_china": "2026-07-07",
+      "brand": "华为Pura X Max",
+      "category": "自述体验",
+      "research_note": "华为出差一周影像、输入法和外屏续航满意，壳价与赠保时机有遗憾。",
+      "reading_tier": "较长正文",
+      "topics": [
+        "应用/系统适配",
+        "影像/视频通话",
+        "续航/充电",
+        "维修/保障/耐用",
+        "价格/保值"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6a4cc7ad0000000007012f45",
+      "queries": [
+        "Pura X Max 续航 适配"
+      ]
+    },
+    {
+      "number": 172,
+      "id": "6ab0232d000000002b0139d9",
+      "title": "买 华为 Pura X max还是买 小米 18 fold?",
+      "author": "嗨~酷狗~",
+      "published_date_china": "2026-09-21",
+      "brand": "两机均涉及",
+      "category": "选购讨论",
+      "research_note": "小米生态用户担忧换华为后跨设备成本，正文没有实际迁移结果。",
+      "reading_tier": "较长正文",
+      "topics": [
+        "价格/保值"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6ab0232d000000002b0139d9",
+      "queries": [
+        "小米18fold 华为pura x max 对比"
+      ]
+    },
+    {
+      "number": 173,
+      "id": "6a226ef9000000002202c025",
+      "title": "（无标题）",
+      "author": "🌈是椰紫啊！",
+      "published_date_china": "2026-06-05",
+      "brand": "华为Pura X Max",
+      "category": "简短自述",
+      "research_note": "华为成像和使用感不满意想退货，未给测试条件。",
+      "reading_tier": "短评或问答",
+      "topics": [
+        "影像/视频通话"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6a226ef9000000002202c025",
+      "queries": [
+        "Pura X Max 拍照 折痕"
+      ]
+    },
+    {
+      "number": 174,
+      "id": "6aa295c50000000027015a7e",
+      "title": "折叠屏续航焦虑，小米18Fold这6000mAh太稳了",
+      "author": "慢半拍",
+      "published_date_china": "2026-09-10",
+      "brand": "小米18 Fold",
+      "category": "选购讨论",
+      "research_note": "因6000mAh规格而看好小米，尚未购入，不算实际续航测评。",
+      "reading_tier": "较长正文",
+      "topics": [
+        "影像/视频通话",
+        "续航/充电"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6aa295c50000000027015a7e",
+      "queries": [
+        "小米18fold 续航 适配"
+      ]
+    },
+    {
+      "number": 175,
+      "id": "6aaca9cc000000002601fb0f",
+      "title": "小米 18fold 的拍照能力稍微差点",
+      "author": "阿白",
+      "published_date_china": "2026-09-18",
+      "brand": "小米18 Fold",
+      "category": "简短自述",
+      "research_note": "主观认为小米折叠影像不及自家Pro，未给同场景原图。",
+      "reading_tier": "短评或问答",
+      "topics": [
+        "影像/视频通话"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6aaca9cc000000002601fb0f",
+      "queries": [
+        "小米18fold 拍照 折痕"
+      ]
+    },
+    {
+      "number": 176,
+      "id": "69f89c5e00000000220263a3",
+      "title": "Pura X Max真实续航体验分享📱✨",
+      "author": "Neilrys",
+      "published_date_china": "2026-05-04",
+      "brand": "华为Pura X Max",
+      "category": "自述体验",
+      "research_note": "华为多次更新与优化后续航和发热改善，前后用法并未严格受控。",
+      "reading_tier": "较长正文",
+      "topics": [
+        "应用/系统适配",
+        "续航/充电",
+        "温度/发热"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/69f89c5e00000000220263a3",
+      "queries": [
+        "Pura X Max 续航 适配"
+      ]
+    },
+    {
+      "number": 177,
+      "id": "6a9fbb0a000000002a02c38d",
+      "title": "都是10999起售，怎么评？",
+      "author": "龙二Pro",
+      "published_date_china": "2026-09-08",
+      "brand": "两机均涉及",
+      "category": "两机上手",
+      "research_note": "作者手持华为再摸小米，正文只提同起价，具体比较依赖配图。",
+      "reading_tier": "较长正文",
+      "topics": [],
+      "url": "https://www.xiaohongshu.com/explore/6a9fbb0a000000002a02c38d",
+      "queries": [
+        "小米18fold 华为pura x max 对比"
+      ]
+    },
+    {
+      "number": 178,
+      "id": "69ea2133000000001b021ebf",
+      "title": "图7告诉你为什么我最终放弃了Pura X Max",
+      "author": "电浪",
+      "published_date_china": "2026-04-23",
+      "brand": "华为Pura X Max",
+      "category": "门店体验",
+      "research_note": "因华为Max与Mate80RS屏幕观感差距放弃，非与小米的同条件比较。",
+      "reading_tier": "较长正文",
+      "topics": [
+        "折痕/屏幕观感"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/69ea2133000000001b021ebf",
+      "queries": [
+        "Pura X Max 缺点"
+      ]
+    },
+    {
+      "number": 179,
+      "id": "6a55df0a0000000006037a80",
+      "title": "华为 Pura X Max 耗电快｜9 个续航小妙招",
+      "author": "华为汇科",
+      "published_date_china": "2026-07-14",
+      "brand": "华为Pura X Max",
+      "category": "教程转述",
+      "research_note": "省电设置清单含未经验证的推理，没有采信其动画缩放改善续航的归因。",
+      "reading_tier": "较长正文",
+      "topics": [
+        "影像/视频通话",
+        "续航/充电"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6a55df0a0000000006037a80",
+      "queries": [
+        "Pura X Max 续航 适配"
+      ]
+    },
+    {
+      "number": 180,
+      "id": "69f87dcc000000001b021da0",
+      "title": "告诉苹果 我等不到他的折叠屏了！",
+      "author": "我是段嗷嗷吖",
+      "published_date_china": "2026-05-04",
+      "brand": "华为Pura X Max",
+      "category": "自述体验",
+      "research_note": "华为后摄自拍与双人合影体验满意，缺少其他维度测量。",
+      "reading_tier": "较长正文",
+      "topics": [],
+      "url": "https://www.xiaohongshu.com/explore/69f87dcc000000001b021da0",
+      "queries": [
+        "Pura X Max 拍照 折痕"
+      ]
+    },
+    {
+      "number": 181,
+      "id": "6aa78da10000000026009296",
+      "title": "（无标题）",
+      "author": "恐龙抗狼🐺",
+      "published_date_china": "2026-09-14",
+      "brand": "小米18 Fold",
+      "category": "折痕观点",
+      "research_note": "认为小米肉眼折痕浅，缺少使用时长与光线条件。",
+      "reading_tier": "短评或问答",
+      "topics": [
+        "折痕/屏幕观感"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6aa78da10000000026009296",
+      "queries": [
+        "小米18fold 拍照 折痕"
+      ]
+    },
+    {
+      "number": 182,
+      "id": "6afe4612000000002a018bb0",
+      "title": "小米18fold耗电异常",
+      "author": "拿回自信",
+      "published_date_china": "2026-11-19",
+      "brand": "小米18 Fold",
+      "category": "续航求助",
+      "research_note": "小米预计续航数值与一天两充引发担忧，预测数值不是实测时长。",
+      "reading_tier": "短评或问答",
+      "topics": [
+        "续航/充电"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6afe4612000000002a018bb0",
+      "queries": [
+        "小米18fold 续航 适配"
+      ]
+    },
+    {
+      "number": 183,
+      "id": "69fb62ee0000000020038bf0",
+      "title": "想买purax max的心到达了顶峰，求劝退！",
+      "author": "我的hongstar",
+      "published_date_china": "2026-05-06",
+      "brand": "华为Pura X Max",
+      "category": "选购讨论",
+      "research_note": "华为外观与门店手感吸引，广告为购前担忧，未验证实际情况。",
+      "reading_tier": "较长正文",
+      "topics": [],
+      "url": "https://www.xiaohongshu.com/explore/69fb62ee0000000020038bf0",
+      "queries": [
+        "Pura X Max 缺点"
+      ]
+    },
+    {
+      "number": 184,
+      "id": "6afcf69e000000002b03a17c",
+      "title": "（无标题）",
+      "author": "FCU",
+      "published_date_china": "2026-11-18",
+      "brand": "华为Pura X Max",
+      "category": "折痕观点",
+      "research_note": "认为自己的华为Max折痕不明显，未提供统一条件。",
+      "reading_tier": "短评或问答",
+      "topics": [
+        "折痕/屏幕观感"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6afcf69e000000002b03a17c",
+      "queries": [
+        "Pura X Max 拍照 折痕"
+      ]
+    },
+    {
+      "number": 185,
+      "id": "6aa76201000000002603931d",
+      "title": "使用习惯是更大的问题",
+      "author": "守望云开ing",
+      "published_date_china": "2026-09-14",
+      "brand": "小米18 Fold",
+      "category": "自述体验",
+      "research_note": "短宽显示需要更多上下滚动，阅读漫画满意；机型结合其话题与检索上下文确认。",
+      "reading_tier": "较长正文",
+      "topics": [
+        "应用/系统适配"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6aa76201000000002603931d",
+      "queries": [
+        "小米18 Fold"
+      ]
+    },
+    {
+      "number": 186,
+      "id": "6ac99f6c000000000a02006d",
+      "title": "小米18fold影像怎么用？",
+      "author": "yAn壹篮",
+      "published_date_china": "2026-10-10",
+      "brand": "小米18 Fold",
+      "category": "自述体验",
+      "research_note": "小米长焦处理等待、人像发白与移动模糊不合预期，作者求相机操作建议。",
+      "reading_tier": "较长正文",
+      "topics": [
+        "影像/视频通话"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6ac99f6c000000000a02006d",
+      "queries": [
+        "小米18fold 拍照 折痕"
+      ]
+    },
+    {
+      "number": 187,
+      "id": "6aa36d94000000002902cf24",
+      "title": "我宣布小米生态是对🍎最友好的双持选择！",
+      "author": "猫朵的小红书",
+      "published_date_china": "2026-09-11",
+      "brand": "小米18 Fold",
+      "category": "自述体验",
+      "research_note": "小米双持微信与车机互联体验积极，不延伸为所有苹果设备都兼容。",
+      "reading_tier": "较长正文",
+      "topics": [
+        "应用/系统适配"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6aa36d94000000002902cf24",
+      "queries": [
+        "小米18fold 续航 适配"
+      ]
+    },
+    {
+      "number": 188,
+      "id": "69e60b42000000001d01b055",
+      "title": "华为Pura全系价格公布：4699到13999，香？",
+      "author": "科技Mentor",
+      "published_date_china": "2026-04-20",
+      "brand": "华为Pura X Max",
+      "category": "价格转述",
+      "research_note": "汇总华为系列首发价格，不视为当前结算价。",
+      "reading_tier": "较长正文",
+      "topics": [
+        "价格/保值"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/69e60b42000000001d01b055",
+      "queries": [
+        "华为 Pura X Max"
+      ]
+    },
+    {
+      "number": 189,
+      "id": "69f70e060000000035032fbd",
+      "title": "苹果第一次转华为，puraxmax典藏版真实使用",
+      "author": "theresa",
+      "published_date_china": "2026-05-03",
+      "brand": "华为Pura X Max",
+      "category": "自述体验",
+      "research_note": "华为看剧与主题满意，小红书直播功能缺失，仍用苹果处理部分应用。",
+      "reading_tier": "较长正文",
+      "topics": [
+        "应用/系统适配"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/69f70e060000000035032fbd",
+      "queries": [
+        "Pura X Max 使用体验"
+      ]
+    },
+    {
+      "number": 190,
+      "id": "6a9eeed4000000002b003907",
+      "title": "小米18fold千万别买",
+      "author": "jacccck3",
+      "published_date_china": "2026-09-08",
+      "brand": "小米18 Fold",
+      "category": "历史机型观点",
+      "research_note": "按MIX Fold2多年软件体验劝退18 Fold，不能算本代硬件故障证据。",
+      "reading_tier": "较长正文",
+      "topics": [
+        "应用/系统适配"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6a9eeed4000000002b003907",
+      "queries": [
+        "小米18fold 缺点"
+      ]
+    },
+    {
+      "number": 191,
+      "id": "6a9919c30000000026019d27",
+      "title": "说句大实话，小米18 Fold无妄之灾",
+      "author": "数码好好说",
+      "published_date_china": "2026-09-03",
+      "brand": "小米18 Fold",
+      "category": "设计观点",
+      "research_note": "为小米摄像头排布辩护，产品开发时间推断未提供可核验证据。",
+      "reading_tier": "较长正文",
+      "topics": [
+        "影像/视频通话",
+        "续航/充电"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6a9919c30000000026019d27",
+      "queries": [
+        "小米18fold 缺点"
+      ]
+    },
+    {
+      "number": 192,
+      "id": "6a7533670000000022014dd5",
+      "title": "［更新］想买pura x max的心到达顶点，求打醒",
+      "author": "我美式",
+      "published_date_china": "2026-08-07",
+      "brand": "华为Pura X Max",
+      "category": "自述体验",
+      "research_note": "华为购前担心续航生态，六日后更新称使用满意，保留前后变化。",
+      "reading_tier": "较长正文",
+      "topics": [
+        "应用/系统适配",
+        "续航/充电",
+        "折痕/屏幕观感",
+        "价格/保值"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6a7533670000000022014dd5",
+      "queries": [
+        "华为 Pura X Max"
+      ]
+    },
+    {
+      "number": 193,
+      "id": "6afe93c00000000009021f19",
+      "title": "（无标题）",
+      "author": "言若呀！",
+      "published_date_china": "2026-11-19",
+      "brand": "华为Pura X Max",
+      "category": "配色分享",
+      "research_note": "偏好华为尼斯蓝，未提供性能体验。",
+      "reading_tier": "短评或问答",
+      "topics": [],
+      "url": "https://www.xiaohongshu.com/explore/6afe93c00000000009021f19",
+      "queries": [
+        "华为 Pura X Max"
+      ]
+    },
+    {
+      "number": 194,
+      "id": "6aba8957000000001500962d",
+      "title": "小米18fold已用一周",
+      "author": "回响僧",
+      "published_date_china": "2026-09-28",
+      "brand": "小米18 Fold",
+      "category": "自述体验",
+      "research_note": "小米一周后流畅和适配好于预期，仍认为拍照弱、原壳磨膜及配件少。",
+      "reading_tier": "较长正文",
+      "topics": [
+        "应用/系统适配",
+        "影像/视频通话",
+        "续航/充电",
+        "折痕/屏幕观感",
+        "温度/发热"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6aba8957000000001500962d",
+      "queries": [
+        "小米18fold 续航 适配"
+      ]
+    },
+    {
+      "number": 195,
+      "id": "6a9429c9000000002003c14a",
+      "title": "（无标题）",
+      "author": "肉肉和柒柒",
+      "published_date_china": "2026-08-30",
+      "brand": "华为Pura X Max",
+      "category": "屏幕求助",
+      "research_note": "华为购买一周后询问折痕是否正常，未有诊断。",
+      "reading_tier": "短评或问答",
+      "topics": [
+        "折痕/屏幕观感"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6a9429c9000000002003c14a",
+      "queries": [
+        "Pura X Max 拍照 折痕"
+      ]
+    },
+    {
+      "number": 196,
+      "id": "6aa4366a000000002600907b",
+      "title": "18fold拿下拿下，希望不要失望",
+      "author": "ZHDDDD",
+      "published_date_china": "2026-09-12",
+      "brand": "小米18 Fold",
+      "category": "购机/价格分享",
+      "research_note": "小米轻薄满意，低实付含旧机折价、多重补贴及信用卡，不能当裸机售价。",
+      "reading_tier": "较长正文",
+      "topics": [
+        "握持/机身",
+        "续航/充电",
+        "维修/保障/耐用",
+        "价格/保值"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6aa4366a000000002600907b",
+      "queries": [
+        "小米18fold 拍照 折痕"
+      ]
+    },
+    {
+      "number": 197,
+      "id": "69f541c7000000002301cd9e",
+      "title": "Puax max优缺点",
+      "author": "小九久久",
+      "published_date_china": "2026-05-02",
+      "brand": "华为Pura X Max",
+      "category": "选购讨论",
+      "research_note": "已有Pura X及小平板用户考虑Max，主要征求意见。",
+      "reading_tier": "较长正文",
+      "topics": [],
+      "url": "https://www.xiaohongshu.com/explore/69f541c7000000002301cd9e",
+      "queries": [
+        "Pura X Max 缺点"
+      ]
+    },
+    {
+      "number": 198,
+      "id": "69ef57e40000000035031b2b",
+      "title": "Pura X Max已使用N天，说点使用感受",
+      "author": "conie熊🐻",
+      "published_date_china": "2026-04-27",
+      "brand": "华为Pura X Max",
+      "category": "自述体验",
+      "research_note": "华为阅读比例好，但小程序布局、无线充电和偏色有具体反馈。",
+      "reading_tier": "较长正文",
+      "topics": [
+        "应用/系统适配",
+        "影像/视频通话",
+        "续航/充电"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/69ef57e40000000035031b2b",
+      "queries": [
+        "Pura X Max 拍照 折痕"
+      ]
+    },
+    {
+      "number": 199,
+      "id": "6aad0f4a000000002b01fa2e",
+      "title": "小米18fold拍照",
+      "author": "Zcd",
+      "published_date_china": "2026-09-18",
+      "brand": "小米18 Fold",
+      "category": "简短自述",
+      "research_note": "小米日常拍照够用，但遗憾缺少某徕卡拍摄功能。",
+      "reading_tier": "短评或问答",
+      "topics": [
+        "影像/视频通话"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6aad0f4a000000002b01fa2e",
+      "queries": [
+        "小米18fold 拍照 折痕"
+      ]
+    },
+    {
+      "number": 200,
+      "id": "6a02f652000000003502daad",
+      "title": "华为Pura X Max为什么耗电这么快啊",
+      "author": "拥有什么就喜欢什么",
+      "published_date_china": "2026-05-12",
+      "brand": "华为Pura X Max",
+      "category": "续航求助",
+      "research_note": "华为八小时内耗尽，使用强度与亮屏时间未给，不作电池故障判定。",
+      "reading_tier": "短评或问答",
+      "topics": [
+        "续航/充电",
+        "维修/保障/耐用"
+      ],
+      "url": "https://www.xiaohongshu.com/explore/6a02f652000000003502daad",
+      "queries": [
+        "Pura X Max 续航 适配"
+      ]
+    }
+  ]
+}
